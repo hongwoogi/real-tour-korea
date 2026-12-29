@@ -1,0 +1,424 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <link rel="icon" href="data:," />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>페달을 놓은 뒤 10초 · Real Tour</title>
+    <style>
+      :root {
+        background: #0d191e;
+        color: #eaf0f1;
+        color-scheme: dark;
+        font:
+          15px/1.55 system-ui,
+          'Malgun Gothic',
+          sans-serif;
+        font-variant-numeric: tabular-nums;
+        word-break: keep-all;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: auto;
+        width: min(952px, 93%);
+        padding: clamp(16px, 5vh, 54px) 0;
+      }
+      header,
+      nav,
+      .line {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 9px;
+        align-items: center;
+        justify-content: space-between;
+      }
+      h1 {
+        font-size: clamp(25px, 3vw, 34px);
+        margin: 0;
+        letter-spacing: -0.052em;
+        line-height: 1.33;
+      }
+      p {
+        font-size: 14px;
+        color: #b7c9ca;
+        margin: 9px 0;
+      }
+      #intro {
+        max-width: 630px;
+      }
+      em {
+        font-style: normal;
+        color: #c0fa6e;
+      }
+      nav {
+        background: #20333a;
+        padding: 4px;
+        border-radius: 13px;
+        font-weight: 600;
+        gap: 0;
+      }
+      button {
+        padding: 0.47rem 0.88rem;
+        background: transparent;
+        color: inherit;
+        font: inherit;
+        font-size: 14px;
+        border-radius: 10px;
+        border: 0;
+        cursor: pointer;
+      }
+      button[aria-pressed='true'] {
+        color: #0b1b22;
+        background: #c0fa6e;
+      }
+      button:focus-visible,
+      input:focus-visible,
+      a:focus-visible {
+        outline: 2px solid #c0fa6e;
+        outline-offset: 3px;
+      }
+      figure {
+        margin: 19px 0;
+        padding: clamp(9px, 1.6vw, 18px);
+        background: #15272e;
+        border: 1px solid #294049;
+        border-radius: 18px;
+      }
+      svg {
+        width: 100%;
+        height: clamp(224px, 32vh, 328px);
+        display: block;
+        touch-action: pan-y;
+        cursor: crosshair;
+        overflow: visible;
+      }
+      #value {
+        font-size: 14px;
+        font-weight: 670;
+        color: #e4f7f2;
+        min-width: 114px;
+      }
+      label {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        margin: 14px 3px 1px;
+        cursor: pointer;
+      }
+      input {
+        min-width: 0;
+        flex: auto;
+        accent-color: #c0fa6e;
+        cursor: pointer;
+        height: 24px;
+        margin: 0;
+      }
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        line-height: 1.35;
+      }
+      td,
+      th {
+        font-size: 15px;
+        padding: 10px 8px;
+        text-align: right;
+        vertical-align: middle;
+        white-space: nowrap;
+      }
+      th {
+        color: #adc0c3;
+        font-weight: 500;
+        font-size: 13px;
+        padding-top: 0;
+      }
+      td:first-child,
+      th:first-child {
+        text-align: left;
+        padding-left: 3px;
+      }
+      td:last-child,
+      th:last-child {
+        padding-right: 3px;
+      }
+      td {
+        border-top: 1px solid #23363b;
+      }
+      td:nth-child(4) {
+        color: white;
+        font-weight: 720;
+      }
+      a {
+        color: inherit;
+        text-decoration: underline;
+        text-decoration-thickness: 1px;
+        text-underline-offset: 4px;
+        text-decoration-color: #62818c;
+      }
+      a:hover {
+        text-decoration-color: currentColor;
+      }
+      .pin {
+        display: inline-block;
+        background: var(--pin);
+        width: 9px;
+        height: 9px;
+        border-radius: 100%;
+        margin-right: 9px;
+      }
+      small {
+        font-size: 12px;
+        color: #9fb4b6;
+        margin-left: 8px;
+      }
+      #note {
+        margin: 10px auto 0;
+        font-size: 13px;
+        line-height: 1.75;
+      }
+      #key {
+        font-size: 13px;
+        color: #b8cccb;
+        margin: 0 0 8px;
+      }
+      @media (max-width: 680px) {
+        small {
+          display: block;
+          margin: 3px 0 0 16px;
+          font-size: 11px;
+        }
+        td,
+        th {
+          padding: 10px 3px;
+          font-size: 13px;
+        }
+        th {
+          font-size: 11px;
+        }
+        td:first-child {
+          font-size: 13px;
+        }
+        .pin {
+          width: 7px;
+          height: 7px;
+        }
+        figure {
+          margin: 14px 0;
+          border-radius: 14px;
+        }
+        p {
+          font-size: 13px;
+        }
+        nav {
+          width: 100%;
+        }
+        button {
+          flex: auto;
+        }
+        label {
+          gap: 7px;
+        }
+        #value {
+          font-size: 13px;
+          min-width: 104px;
+        }
+      }
+      @media (max-width: 375px) {
+        td,
+        th {
+          font-size: 11px;
+        }
+        button {
+          font-size: 13px;
+          padding: 0.45rem 0.49rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>페달을 놓은 뒤 <em>10초</em></h1>
+      <nav aria-label="초당 페달을 밟는 횟수">
+        <button type="button">초당 1회</button><button type="button" aria-pressed="true">초당 2회</button
+        ><button type="button">초당 3회</button>
+      </nav>
+    </header>
+    <p id="intro">
+      처음 10초는 좌우 페달을 번갈아 밟고, 다음 10초는 브레이크를 쓰지 않고 굴러갑니다. 입력 횟수를 바꾸거나
+      그래프 위에서 시간을 움직여 보세요.
+    </p>
+    <figure>
+      <div id="key" class="line"><span>속도 (km/h)</span><span>시간 (초)</span></div>
+      <svg
+        role="img"
+        aria-label="경사별 20초간 자전거 속도 변화. 아래 표에서 선택한 시간의 값을 확인할 수 있습니다."
+      ></svg>
+      <label
+        ><input type="range" min="0" max="200" value="150" aria-label="주행 시점" /><output
+          id="value"
+        ></output
+      ></label>
+    </figure>
+    <table aria-label="구간별 주행 속도 km/h">
+      <thead>
+        <tr>
+          <th>게임 위치</th>
+          <th>평균 경사</th>
+          <th>10초</th>
+          <th id="clock">15초</th>
+          <th>20초</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+    <p id="note">
+      구간 이름을 누르면 게임에서 해당 위치를 미리 봅니다.<span id="login" hidden>
+        배포본은 소유자 계정으로 로그인해야 합니다.</span
+      ><br />같은 세기의 입력을 게임의 Rust 이동 엔진에 주고 1초에 60번 경사와 속도를 계산했습니다. 경사율은
+      20초 동안의 평균이며, 위치는 지도 중심선 기준입니다. 실제 주행 속도나 제동거리는 달라질 수 있습니다.
+    </p>
+    <script>
+      const sets = /*results*/ []
+      const colors = ['#ffa87b', '#78d4fc', '#c0fa6e', '#cdadff']
+      const names = ['오르막', '평지', '내리막', '급내리막']
+      const $ = (s) => document.querySelector(s)
+      const fromFile = location.protocol === 'file:'
+      const game = fromFile
+        ? 'https://real-tour-korea-river-ride.hong-woogi.chatgpt.site/'
+        : new URL('./', location.href).href
+      $('#login').hidden = !fromFile
+      const graph = $('svg'),
+        track = $('input'),
+        buttons = document.querySelectorAll('button')
+      let current = sets[1],
+        x0 = 29,
+        dx = 1
+      function time(t) {
+        return (t / 10).toFixed(1) + '초'
+      }
+      function render() {
+        const w = graph.clientWidth,
+          h = graph.clientHeight
+        const height = h - 55,
+          start = 26,
+          base = height + start
+        dx = (w - x0 - 14) / 200
+        const x = (i) => x0 + i * dx,
+          y = (v) => base - (v * height) / 60
+        const tick = track.valueAsNumber
+        let shapes =
+          '<rect x="' +
+          x(100) +
+          '" y="' +
+          start +
+          '" width="' +
+          100 * dx +
+          '" height="' +
+          height +
+          '" fill="#bfebbc" fill-opacity=".044"/>'
+        const line = (x1, y1, x2, y2, c, dots = '') =>
+          '<line x1="' +
+          x1 +
+          '" y1="' +
+          y1 +
+          '" x2="' +
+          x2 +
+          '" y2="' +
+          y2 +
+          '" stroke="' +
+          c +
+          '" stroke-dasharray="' +
+          dots +
+          '"/>'
+        const label = (a, b, t, c, align = 'middle') =>
+          '<text x="' +
+          a +
+          '" y="' +
+          b +
+          '" font-size="12" fill="' +
+          c +
+          '" text-anchor="' +
+          align +
+          '">' +
+          t +
+          '</text>'
+        for (let i = 0; i <= 60; i += 15) {
+          shapes += line(x0, y(i), x(200), y(i), '#2e454b')
+          shapes += label(x0 - 8, y(i) + 4, i, '#a1b3b8', 'end')
+        }
+        for (let i = 0; i <= 200; i += 50) shapes += label(x(i), h - 5, i / 10, '#a1b3b8')
+        shapes += label(x(50), 15, '페달 밟기', '#b7cbd2') + label(x(150), 15, '관성 주행', '#c0fa6e')
+        shapes += line(x(100), 17, x(100), base, '#bad4c2', '4 5')
+        current.forEach(({ speed }, i) => {
+          const path = speed.map((s, j) => x(j).toFixed(1) + ',' + y(s).toFixed(1)).join(' ')
+          shapes +=
+            '<polyline fill="none" stroke="' + colors[i] + '" stroke-width="2.6" points="' + path + '"/>'
+        })
+        shapes += line(x(tick), start, x(tick), base, '#e8efed')
+        current.forEach(({ speed }, i) => {
+          shapes +=
+            '<circle cx="' +
+            x(tick) +
+            '" cy="' +
+            y(speed[tick]) +
+            '" r="4.8" fill="' +
+            colors[i] +
+            '" stroke="#14222a" stroke-width="2"/>'
+        })
+        graph.innerHTML = shapes
+        $('#value').textContent = time(tick) + ' · ' + (tick < 100 ? '페달' : '관성')
+        track.setAttribute('aria-valuetext', time(tick))
+        $('#clock').textContent = time(tick)
+        document
+          .querySelectorAll('.now')
+          .forEach((n, i) => (n.textContent = current[i].speed[tick].toFixed(1)))
+      }
+      function select(index) {
+        current = sets[index]
+        buttons.forEach((b, i) => b.setAttribute('aria-pressed', String(i === index)))
+        $('tbody').innerHTML = current
+          .map(({ start, slope, speed }, i) => {
+            const href = game + '?tour=' + start
+            return (
+              '<tr><td><i class="pin" style="--pin:' +
+              colors[i] +
+              '"></i><a target="_blank" rel="noopener" href="' +
+              href +
+              '">' +
+              names[i] +
+              ' ↗</a><small>' +
+              (start / 1000).toFixed(3) +
+              ' km</small></td><td>' +
+              (slope > 0 ? '+' : '') +
+              slope.toFixed(1) +
+              '%</td><td>' +
+              speed[100].toFixed(1) +
+              '</td><td class="now"></td><td>' +
+              speed[200].toFixed(1) +
+              '</td></tr>'
+            )
+          })
+          .join('')
+        render()
+      }
+      buttons.forEach((b, i) => (b.onclick = () => select(i)))
+      function scrub(e) {
+        const coord = e.clientX - graph.getBoundingClientRect().left
+        track.value = Math.round((coord - x0) / dx)
+        render()
+      }
+      graph.onpointerdown = (e) => {
+        graph.setPointerCapture(e.pointerId)
+        scrub(e)
+      }
+      graph.onpointermove = (e) => {
+        if (graph.hasPointerCapture(e.pointerId)) scrub(e)
+      }
+      track.oninput = render
+      window.onresize = render
+      select(1)
+    </script>
+  </body>
+</html>

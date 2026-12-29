@@ -1,0 +1,14 @@
+[package]
+name = "journey"
+edition = "2021"
+version = "0.1.0"
+publish = false
+
+[lib]
+crate-type = ["cdylib","rlib"]
+
+[profile.release]
+lto = true
+opt-level = "s"
+panic = "abort"
+strip = true

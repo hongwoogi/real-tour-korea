@@ -1,0 +1,120 @@
+.rideDirection {
+  margin: 14px 0;
+}
+.rideDirection [role='group'] {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  padding: 4px;
+  gap: 4px;
+  border-radius: 15px;
+  background: #e4eaeb;
+}
+.rideDirection button {
+  border-radius: 11px;
+  color: #465961;
+  min-height: 42px;
+  gap: 6px;
+  font-size: 15px;
+}
+.rideDirection button[aria-pressed='true'] {
+  color: white;
+  background: #183e40;
+  box-shadow: 0 2px 5px #1632321c;
+}
+.rideDirection button[aria-pressed='true'] svg {
+  color: #b5fa83;
+}
+.rideDirection p {
+  margin-top: 6px;
+  text-align: center;
+  font-size: 12px;
+}
+#revisitNext {
+  width: 100%;
+  margin-top: 12px;
+  text-align: left;
+  border: 1px solid #ddbd7e;
+  border-radius: 10px;
+  background: #fff1ce;
+  padding: 10px 12px;
+  color: #673c13;
+  gap: 10px;
+  font-size: 14px;
+}
+#revisitNext > svg {
+  flex-shrink: 0;
+}
+#revisitNext span {
+  flex: 1;
+}
+#revisitNext small {
+  display: block;
+  color: #70512c;
+  font-size: 12px;
+}
+#revisitNext b {
+  font-size: 13px;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+#revisitNext b svg {
+  width: 16px;
+}
+.stamps:not(.designs) .stamp.missed {
+  background: #ffefc69e;
+}
+.stamps:not(.designs) .missed .stamp-meta {
+  color: #88420c;
+  font-weight: 700;
+}
+.stamp.missed span svg:not(.seal) {
+  background: #8d4a17;
+  color: white;
+  width: 20px;
+  height: 20px;
+  padding: 4px;
+}
+@media (hover: hover) {
+  .rideDirection button[aria-pressed='false']:hover {
+    background: #f7fbfa;
+  }
+  #revisitNext:hover,
+  .stamps:not(.designs) .stamp.missed:hover {
+    background: #ffe3a0;
+  }
+}
+.revisitAward p + p {
+  margin-top: 10px;
+}
+#target.edgeLeft {
+  padding-left: 12px;
+}
+#target.edgeLeft::after,
+#target.edgeRight::before {
+  content: '';
+  width: 7px;
+  height: 7px;
+  border-top: 2px solid currentColor;
+  border-right: 2px solid currentColor;
+  transform: rotate(45deg);
+}
+#target.edgeLeft::after {
+  transform: rotate(-135deg);
+}
+@media (min-width: 540px) and (max-height: 560px) {
+  #target.compactPin span {
+    display: flex;
+    font-size: 12px;
+    gap: 5px;
+  }
+  #target.compactPin b {
+    font-size: 12px;
+  }
+}
+@media (max-width: 380px) {
+  .revisitAward + .footer button {
+    padding-inline: 7px;
+    font-size: 14px;
+  }
+}

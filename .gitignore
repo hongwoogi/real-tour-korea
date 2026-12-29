@@ -1,0 +1,15 @@
+node_modules/
+dist/
+.venv/
+engine/target/
+test-results/
+playwright-report/
+*.log
+__pycache__/
+.cache/
+.ruff_cache/
+.vercel/
+.env
+.env.*
+!.env.example
+/real-tour-web.zip

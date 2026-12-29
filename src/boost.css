@@ -1,0 +1,230 @@
+#boostControl,
+#boostPanel {
+  position: absolute;
+  --amber: #ffce7c;
+}
+#boostControl {
+  left: 118px;
+  bottom: 64px;
+  display: flex;
+  height: 38px;
+  border-radius: 24px;
+  font-size: 14px;
+  white-space: nowrap;
+}
+.stats .time {
+  width: max-content;
+}
+#boostControl button {
+  border-radius: inherit;
+  gap: 5px;
+  font-weight: 710;
+}
+#booster {
+  padding: 0 10px;
+}
+#boostControl svg {
+  width: 16px;
+  height: 16px;
+  stroke-width: 2.4px;
+}
+#booster svg:first-child,
+.boostHeading svg {
+  color: var(--amber);
+  fill: currentColor;
+}
+#booster svg:last-child {
+  width: 13px;
+  opacity: 0.8;
+}
+#booster[aria-expanded='true'] svg:last-child {
+  rotate: 180deg;
+}
+#boostControl.active {
+  color: #2d240e;
+  background: var(--amber);
+  border-color: #ffeba9;
+}
+#boostControl.active #booster {
+  padding: 0 9px 0 12px;
+  font-size: 16px;
+}
+#boostControl.active #booster svg:first-child {
+  color: inherit;
+}
+#boostControl.active #booster svg:last-child {
+  display: none;
+}
+#boostOff {
+  position: relative;
+  width: 39px;
+}
+#boostOff::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  height: 18px;
+  border-left: 1px solid #47381b52;
+}
+#book.boosted svg,
+#target.boosted b {
+  color: #ffce7c;
+}
+#target.boosted > svg {
+  background: #ffce7c;
+}
+#boostPanel {
+  z-index: 9;
+  bottom: 172px;
+  left: 0;
+  width: min(306px, 100vw - var(--edge) * 2);
+  padding: 16px;
+  background: #13262ff5;
+  border-radius: 22px;
+  pointer-events: auto;
+  word-break: keep-all;
+}
+.boostHeading,
+#boostNotice {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+.boostHeading {
+  font-size: 18px;
+  font-weight: 770;
+}
+.boostHeading svg {
+  width: 18px;
+}
+.boostHeading small {
+  margin-left: auto;
+  font-size: 13px;
+  color: #d3dfe5;
+  font-weight: 560;
+}
+.boostChoices {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 6px;
+  margin: 13px 0;
+}
+.boostChoices button {
+  flex-direction: column;
+  gap: 3px;
+  height: 62px;
+  background: #ffffff15;
+  border-radius: 13px;
+  font-size: 13px;
+  font-weight: 550;
+}
+.boostChoices b {
+  font-size: 18px;
+  font-weight: 790;
+}
+.boostChoices [aria-pressed='true'] {
+  background: var(--amber);
+  color: #272312;
+}
+.boostChoices [data-boost='0'][aria-pressed='true'] {
+  background: var(--lime);
+}
+#boostNotice {
+  font-size: 13px;
+  line-height: 1.4;
+  font-weight: 550;
+  color: #ffe0ac;
+}
+#boostNotice svg {
+  width: 15px;
+  height: 15px;
+}
+@media (hover: hover) {
+  #boostControl button:hover,
+  .boostChoices [aria-pressed='false']:hover {
+    background: #ffffff30;
+  }
+}
+@media (min-width: 711px) and (max-height: 560px) and (pointer: fine) {
+  /* The clock is hidden here. Keep its row available for the booster. */
+  .stats .speed {
+    margin-bottom: 54px;
+  }
+}
+@media (pointer: coarse), (max-width: 710px) {
+  #boostControl,
+  #boostPanel {
+    left: 50%;
+    transform: translateX(-50%);
+  }
+  #boostControl {
+    height: 41px;
+    bottom: calc(var(--base) + 186px);
+  }
+  #boostPanel {
+    bottom: calc(var(--base) + 236px);
+  }
+  #hud #toast {
+    bottom: calc(var(--base) + max(236px, 102px + min(17dvh, 152px)));
+  }
+}
+@media (max-height: 560px) and (pointer: coarse), (max-height: 560px) and (max-width: 710px) {
+  #boostControl {
+    bottom: calc(var(--base) + 148px);
+  }
+  #hud #toast,
+  #boostPanel {
+    bottom: calc(var(--base) + 195px);
+  }
+}
+@media (max-height: 560px) and (min-width: 555px) and (pointer: coarse),
+  (max-height: 560px) and (min-width: 555px) and (max-width: 710px) {
+  #boostControl {
+    bottom: calc(var(--base) + 27px);
+    left: calc(var(--edge) + 105px);
+    transform: none;
+  }
+  #boostPanel,
+  #hud #toast {
+    bottom: calc(var(--base) + 158px);
+  }
+}
+@media (max-height: 470px) and (min-width: 555px) and (pointer: coarse) {
+  #boostControl {
+    bottom: calc(var(--base) + 10px);
+  }
+  #boostPanel,
+  #hud #toast {
+    bottom: calc(var(--base) + 142px);
+  }
+}
+@media (max-height: 470px) and (max-width: 554px) and (pointer: coarse) {
+  #boostControl {
+    bottom: calc(var(--base) + 126px);
+  }
+  #boostPanel,
+  #hud #toast {
+    bottom: calc(var(--base) + 174px);
+  }
+}
+@media (max-height: 380px) {
+  #boostPanel {
+    padding-block: 10px;
+    bottom: min(calc(var(--base) + 193px), calc(100dvh - 122px - env(safe-area-inset-top)));
+  }
+  .boostHeading {
+    display: none;
+  }
+  .boostChoices {
+    margin: 0 0 8px;
+  }
+  .boostChoices button {
+    height: 54px;
+  }
+}
+@media (max-width: 554px) and (max-height: 350px) and (pointer: fine) {
+  .course {
+    transform-origin: top left;
+    scale: 0.85;
+  }
+}

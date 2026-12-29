@@ -1,0 +1,4462 @@
+{
+  "date": "2026-12-28",
+  "os": "Windows",
+  "gpu": "AMD Radeon RX 6750 XT",
+  "driver": "32.0.21045.35002",
+  "chrome": "159.0.8154.113",
+  "onlineBuildings": false,
+  "server": "local vite dev",
+  "desktop": {
+    "viewport": [
+      1296,
+      782
+    ],
+    "deviceScaleFactor": 1,
+    "high": true
+  },
+  "touch": {
+    "viewport": [
+      390,
+      844
+    ],
+    "deviceScaleFactor": 2,
+    "high": false,
+    "emulatedOnDesktop": true
+  },
+  "measurements": {
+    "tools/endurance.mjs": [
+      {
+        "mode": "bike",
+        "hz": 30,
+        "ticks": 2967140,
+        "metres": 603670.42,
+        "hours": 27.474,
+        "stamps": 25,
+        "lowPercent": -12.2,
+        "highPercent": 12.2,
+        "peakKph": 64.8,
+        "peakAcceleration": 1.515,
+        "peakDeceleration": 0.785,
+        "arrivals": [
+          {
+            "name": "아라서해갑문",
+            "metres": 10.91,
+            "seconds": 4.77
+          },
+          {
+            "name": "아라한강갑문",
+            "metres": 20545.82,
+            "seconds": 3184.93
+          },
+          {
+            "name": "여의도",
+            "metres": 33718.93,
+            "seconds": 5214.37
+          },
+          {
+            "name": "광나루자전거공원",
+            "metres": 57741.61,
+            "seconds": 8947.33
+          },
+          {
+            "name": "능내역",
+            "metres": 80460.43,
+            "seconds": 12677.13
+          },
+          {
+            "name": "양평자전거쉼터",
+            "metres": 103629.22,
+            "seconds": 16524.47
+          },
+          {
+            "name": "이포보",
+            "metres": 118278.44,
+            "seconds": 19019.43
+          },
+          {
+            "name": "여주보",
+            "metres": 131303.86,
+            "seconds": 21053.73
+          },
+          {
+            "name": "강천보",
+            "metres": 141661.98,
+            "seconds": 22678.93
+          },
+          {
+            "name": "비내섬",
+            "metres": 171941.08,
+            "seconds": 27673.83
+          },
+          {
+            "name": "충주탄금대",
+            "metres": 202875.06,
+            "seconds": 32724.47
+          },
+          {
+            "name": "수안보온천",
+            "metres": 230569.69,
+            "seconds": 37439.47
+          },
+          {
+            "name": "이화령휴게소",
+            "metres": 248192.51,
+            "seconds": 41875.37
+          },
+          {
+            "name": "문경불정역",
+            "metres": 270077.1,
+            "seconds": 44835.2
+          },
+          {
+            "name": "상주상풍교",
+            "metres": 301121.23,
+            "seconds": 49666.43
+          },
+          {
+            "name": "상주보",
+            "metres": 311802.03,
+            "seconds": 51532.87
+          },
+          {
+            "name": "낙단보",
+            "metres": 328954.21,
+            "seconds": 54464.8
+          },
+          {
+            "name": "구미보",
+            "metres": 346829.3,
+            "seconds": 57222.97
+          },
+          {
+            "name": "칠곡보",
+            "metres": 378478.73,
+            "seconds": 62123.8
+          },
+          {
+            "name": "강정고령보",
+            "metres": 405036.99,
+            "seconds": 66318.23
+          },
+          {
+            "name": "달성보",
+            "metres": 425956.13,
+            "seconds": 69543.6
+          },
+          {
+            "name": "합천창녕보",
+            "metres": 458854.08,
+            "seconds": 75099.83
+          },
+          {
+            "name": "창녕함안보",
+            "metres": 513894.71,
+            "seconds": 84902.93
+          },
+          {
+            "name": "양산물문화관",
+            "metres": 575618.63,
+            "seconds": 94569.2
+          },
+          {
+            "name": "낙동강하굿둑",
+            "metres": 603670.42,
+            "seconds": 98904.67
+          }
+        ]
+      },
+      {
+        "mode": "pedals",
+        "hz": 30,
+        "ticks": 2382290,
+        "metres": 603670.42,
+        "hours": 22.058,
+        "stamps": 25,
+        "lowPercent": -12.2,
+        "highPercent": 12.2,
+        "peakKph": 64.8,
+        "peakAcceleration": 1.814,
+        "peakDeceleration": 1.093,
+        "arrivals": [
+          {
+            "name": "아라서해갑문",
+            "metres": 10.91,
+            "seconds": 4.4
+          },
+          {
+            "name": "아라한강갑문",
+            "metres": 20545.82,
+            "seconds": 2578.27
+          },
+          {
+            "name": "여의도",
+            "metres": 33718.93,
+            "seconds": 4210.6
+          },
+          {
+            "name": "광나루자전거공원",
+            "metres": 57741.61,
+            "seconds": 7217.7
+          },
+          {
+            "name": "능내역",
+            "metres": 80460.43,
+            "seconds": 10210.27
+          },
+          {
+            "name": "양평자전거쉼터",
+            "metres": 103629.22,
+            "seconds": 13270.63
+          },
+          {
+            "name": "이포보",
+            "metres": 118278.44,
+            "seconds": 15276.7
+          },
+          {
+            "name": "여주보",
+            "metres": 131303.86,
+            "seconds": 16922.17
+          },
+          {
+            "name": "강천보",
+            "metres": 141661.98,
+            "seconds": 18236.67
+          },
+          {
+            "name": "비내섬",
+            "metres": 171941.08,
+            "seconds": 22270.2
+          },
+          {
+            "name": "충주탄금대",
+            "metres": 202875.06,
+            "seconds": 26333.77
+          },
+          {
+            "name": "수안보온천",
+            "metres": 230569.69,
+            "seconds": 30159.93
+          },
+          {
+            "name": "이화령휴게소",
+            "metres": 248192.51,
+            "seconds": 33721.9
+          },
+          {
+            "name": "문경불정역",
+            "metres": 270077.1,
+            "seconds": 36068.43
+          },
+          {
+            "name": "상주상풍교",
+            "metres": 301121.23,
+            "seconds": 39909.3
+          },
+          {
+            "name": "상주보",
+            "metres": 311802.03,
+            "seconds": 41404.13
+          },
+          {
+            "name": "낙단보",
+            "metres": 328954.21,
+            "seconds": 43751.3
+          },
+          {
+            "name": "구미보",
+            "metres": 346829.3,
+            "seconds": 45963.87
+          },
+          {
+            "name": "칠곡보",
+            "metres": 378478.73,
+            "seconds": 49903.6
+          },
+          {
+            "name": "강정고령보",
+            "metres": 405036.99,
+            "seconds": 53263.8
+          },
+          {
+            "name": "달성보",
+            "metres": 425956.13,
+            "seconds": 55858.53
+          },
+          {
+            "name": "합천창녕보",
+            "metres": 458854.08,
+            "seconds": 60314.3
+          },
+          {
+            "name": "창녕함안보",
+            "metres": 513894.71,
+            "seconds": 68159.63
+          },
+          {
+            "name": "양산물문화관",
+            "metres": 575618.63,
+            "seconds": 75917.73
+          },
+          {
+            "name": "낙동강하굿둑",
+            "metres": 603670.42,
+            "seconds": 79409.67
+          }
+        ]
+      },
+      {
+        "mode": "walk",
+        "hz": 30,
+        "ticks": 11236922,
+        "metres": 603670.42,
+        "hours": 104.046,
+        "stamps": 25,
+        "lowPercent": -12.2,
+        "highPercent": 12.2,
+        "peakKph": 6.77,
+        "peakAcceleration": 3.4,
+        "peakDeceleration": 0.025,
+        "arrivals": [
+          {
+            "name": "아라서해갑문",
+            "metres": 10.91,
+            "seconds": 7
+          },
+          {
+            "name": "아라한강갑문",
+            "metres": 20545.82,
+            "seconds": 12702.13
+          },
+          {
+            "name": "여의도",
+            "metres": 33718.93,
+            "seconds": 20833.93
+          },
+          {
+            "name": "광나루자전거공원",
+            "metres": 57741.61,
+            "seconds": 35683.5
+          },
+          {
+            "name": "능내역",
+            "metres": 80460.43,
+            "seconds": 49799.83
+          },
+          {
+            "name": "양평자전거쉼터",
+            "metres": 103629.22,
+            "seconds": 64172.63
+          },
+          {
+            "name": "이포보",
+            "metres": 118278.44,
+            "seconds": 73310.43
+          },
+          {
+            "name": "여주보",
+            "metres": 131303.86,
+            "seconds": 81367.27
+          },
+          {
+            "name": "강천보",
+            "metres": 141661.98,
+            "seconds": 87779.9
+          },
+          {
+            "name": "비내섬",
+            "metres": 171941.08,
+            "seconds": 106600.9
+          },
+          {
+            "name": "충주탄금대",
+            "metres": 202875.06,
+            "seconds": 125799.77
+          },
+          {
+            "name": "수안보온천",
+            "metres": 230569.69,
+            "seconds": 143158
+          },
+          {
+            "name": "이화령휴게소",
+            "metres": 248192.51,
+            "seconds": 154817.43
+          },
+          {
+            "name": "문경불정역",
+            "metres": 270077.1,
+            "seconds": 167792.4
+          },
+          {
+            "name": "상주상풍교",
+            "metres": 301121.23,
+            "seconds": 186918.27
+          },
+          {
+            "name": "상주보",
+            "metres": 311802.03,
+            "seconds": 193588.17
+          },
+          {
+            "name": "낙단보",
+            "metres": 328954.21,
+            "seconds": 204260.27
+          },
+          {
+            "name": "구미보",
+            "metres": 346829.3,
+            "seconds": 215283.63
+          },
+          {
+            "name": "칠곡보",
+            "metres": 378478.73,
+            "seconds": 234824.03
+          },
+          {
+            "name": "강정고령보",
+            "metres": 405036.99,
+            "seconds": 251252.13
+          },
+          {
+            "name": "달성보",
+            "metres": 425956.13,
+            "seconds": 264167.3
+          },
+          {
+            "name": "합천창녕보",
+            "metres": 458854.08,
+            "seconds": 284664.87
+          },
+          {
+            "name": "창녕함안보",
+            "metres": 513894.71,
+            "seconds": 319095.57
+          },
+          {
+            "name": "양산물문화관",
+            "metres": 575618.63,
+            "seconds": 357237.6
+          },
+          {
+            "name": "낙동강하굿둑",
+            "metres": 603670.42,
+            "seconds": 374564.07
+          }
+        ]
+      }
+    ],
+    "tools/startup.mjs": [
+      {
+        "spot": "jeongseojin",
+        "compact": false,
+        "loaded": 2788,
+        "draw": 6529,
+        "ready": 6544,
+        "longest": 1376,
+        "requests": 249,
+        "bodyMiB": 49.4
+      },
+      {
+        "spot": "yeouido",
+        "compact": false,
+        "loaded": 2294,
+        "draw": 5676,
+        "ready": 5690,
+        "longest": 1087,
+        "requests": 249,
+        "bodyMiB": 49.9
+      },
+      {
+        "spot": "dodong",
+        "compact": false,
+        "loaded": 2499,
+        "draw": 5521,
+        "ready": 5540,
+        "longest": 965,
+        "requests": 266,
+        "bodyMiB": 55.2
+      },
+      {
+        "spot": "jeongseojin",
+        "compact": true,
+        "loaded": 2516,
+        "draw": 5106,
+        "ready": 5118,
+        "longest": 595,
+        "requests": 237,
+        "bodyMiB": 26.5
+      },
+      {
+        "spot": "yeouido",
+        "compact": true,
+        "loaded": 2522,
+        "draw": 5075,
+        "ready": 5089,
+        "longest": 594,
+        "requests": 237,
+        "bodyMiB": 26.9
+      },
+      {
+        "spot": "dodong",
+        "compact": true,
+        "loaded": 2585,
+        "draw": 4551,
+        "ready": 4561,
+        "longest": 529,
+        "requests": 252,
+        "bodyMiB": 27.2
+      }
+    ],
+    "tools/profile.mjs": [
+      {
+        "device": "desktop",
+        "resolution": [
+          1296,
+          782
+        ],
+        "samples": [
+          {
+            "at": 0,
+            "layer": "off",
+            "buildings": 0,
+            "shadowPixels": [
+              2048,
+              1536,
+              1024
+            ],
+            "fps": 59.9,
+            "p95ms": 16.8,
+            "calls": 842,
+            "triangles": 2192048,
+            "geometries": 324,
+            "textures": 159,
+            "loadedTiles": 4,
+            "materials": 158,
+            "targetMiB": 49.4,
+            "textureMiB": 105,
+            "renderbufferMiB": 7.9,
+            "glBufferMiB": 8.6,
+            "ms": 9903,
+            "backingMiB": 43.2,
+            "jsHeapMiB": 31,
+            "rendererPrivateMiB": 262,
+            "gpuProcessPrivateMiB": 657.3
+          },
+          {
+            "at": 4500,
+            "layer": "off",
+            "buildings": 0,
+            "shadowPixels": [
+              2048,
+              1536,
+              1024
+            ],
+            "fps": 59.7,
+            "p95ms": 16.9,
+            "calls": 425,
+            "triangles": 762518,
+            "geometries": 258,
+            "textures": 168,
+            "loadedTiles": 6,
+            "materials": 162,
+            "targetMiB": 49.4,
+            "textureMiB": 104.1,
+            "renderbufferMiB": 7.9,
+            "glBufferMiB": 7.2,
+            "ms": 15345,
+            "backingMiB": 52.1,
+            "jsHeapMiB": 32.8,
+            "rendererPrivateMiB": 292.3,
+            "gpuProcessPrivateMiB": 630.3
+          },
+          {
+            "at": 6680,
+            "layer": "off",
+            "buildings": 0,
+            "shadowPixels": [
+              2048,
+              1536,
+              1024
+            ],
+            "fps": 59.9,
+            "p95ms": 16.8,
+            "calls": 461,
+            "triangles": 875894,
+            "geometries": 271,
+            "textures": 175,
+            "loadedTiles": 9,
+            "materials": 166,
+            "targetMiB": 49.4,
+            "textureMiB": 109.1,
+            "renderbufferMiB": 7.9,
+            "glBufferMiB": 8.5,
+            "ms": 19912,
+            "backingMiB": 50.4,
+            "jsHeapMiB": 33.4,
+            "rendererPrivateMiB": 290.3,
+            "gpuProcessPrivateMiB": 633.4
+          },
+          {
+            "at": 36500,
+            "layer": "off",
+            "buildings": 0,
+            "shadowPixels": [
+              2048,
+              1536,
+              1024
+            ],
+            "fps": 59.9,
+            "p95ms": 16.8,
+            "calls": 372,
+            "triangles": 808782,
+            "geometries": 278,
+            "textures": 179,
+            "loadedTiles": 4,
+            "materials": 183,
+            "targetMiB": 49.4,
+            "textureMiB": 109.8,
+            "renderbufferMiB": 7.9,
+            "glBufferMiB": 11.5,
+            "ms": 24933,
+            "backingMiB": 47.4,
+            "jsHeapMiB": 35.3,
+            "rendererPrivateMiB": 291.1,
+            "gpuProcessPrivateMiB": 654.1
+          },
+          {
+            "at": 141000,
+            "layer": "off",
+            "buildings": 0,
+            "shadowPixels": [
+              2048,
+              1536,
+              1024
+            ],
+            "fps": 59.9,
+            "p95ms": 16.9,
+            "calls": 410,
+            "triangles": 705227,
+            "geometries": 288,
+            "textures": 182,
+            "loadedTiles": 6,
+            "materials": 193,
+            "targetMiB": 49.4,
+            "textureMiB": 112.8,
+            "renderbufferMiB": 7.9,
+            "glBufferMiB": 7.4,
+            "ms": 29126,
+            "backingMiB": 43.7,
+            "jsHeapMiB": 34.6,
+            "rendererPrivateMiB": 291.7,
+            "gpuProcessPrivateMiB": 664.6
+          },
+          {
+            "at": 590805.031,
+            "layer": "off",
+            "buildings": 0,
+            "shadowPixels": [
+              2048,
+              1536,
+              1024
+            ],
+            "fps": 59.9,
+            "p95ms": 16.9,
+            "calls": 330,
+            "triangles": 636539,
+            "geometries": 293,
+            "textures": 190,
+            "loadedTiles": 8,
+            "materials": 200,
+            "targetMiB": 49.4,
+            "textureMiB": 117.1,
+            "renderbufferMiB": 7.9,
+            "glBufferMiB": 9.7,
+            "ms": 33591,
+            "backingMiB": 44.4,
+            "jsHeapMiB": 35.4,
+            "rendererPrivateMiB": 297.9,
+            "gpuProcessPrivateMiB": 684
+          },
+          {
+            "at": 4500,
+            "layer": "off",
+            "buildings": 0,
+            "shadowPixels": [
+              2048,
+              1536,
+              1024
+            ],
+            "fps": 59.9,
+            "p95ms": 16.8,
+            "calls": 391,
+            "triangles": 747134,
+            "geometries": 271,
+            "textures": 189,
+            "loadedTiles": 6,
+            "materials": 196,
+            "targetMiB": 49.4,
+            "textureMiB": 116.9,
+            "renderbufferMiB": 7.9,
+            "glBufferMiB": 8.4,
+            "ms": 38747,
+            "backingMiB": 41.4,
+            "jsHeapMiB": 35.4,
+            "rendererPrivateMiB": 290.8,
+            "gpuProcessPrivateMiB": 690.6
+          }
+        ]
+      },
+      {
+        "device": "touch",
+        "resolution": [
+          585,
+          1266
+        ],
+        "samples": [
+          {
+            "at": 0,
+            "layer": "off",
+            "buildings": 0,
+            "shadowPixels": [
+              1024,
+              768
+            ],
+            "fps": 59.9,
+            "p95ms": 16.8,
+            "calls": 487,
+            "triangles": 1080960,
+            "geometries": 277,
+            "textures": 128,
+            "loadedTiles": 4,
+            "materials": 156,
+            "targetMiB": 8.1,
+            "textureMiB": 41.5,
+            "renderbufferMiB": 1.9,
+            "glBufferMiB": 7.1,
+            "ms": 7032,
+            "backingMiB": 33.5,
+            "jsHeapMiB": 28.9,
+            "rendererPrivateMiB": 211.7,
+            "gpuProcessPrivateMiB": 573.2
+          },
+          {
+            "at": 4500,
+            "layer": "off",
+            "buildings": 0,
+            "shadowPixels": [
+              1024,
+              768
+            ],
+            "fps": 59.9,
+            "p95ms": 16.9,
+            "calls": 259,
+            "triangles": 363918,
+            "geometries": 216,
+            "textures": 132,
+            "loadedTiles": 6,
+            "materials": 158,
+            "targetMiB": 8.1,
+            "textureMiB": 43.1,
+            "renderbufferMiB": 1.9,
+            "glBufferMiB": 5.1,
+            "ms": 12252,
+            "backingMiB": 32.7,
+            "jsHeapMiB": 30.1,
+            "rendererPrivateMiB": 212,
+            "gpuProcessPrivateMiB": 504.7
+          },
+          {
+            "at": 6680,
+            "layer": "off",
+            "buildings": 0,
+            "shadowPixels": [
+              1024,
+              768
+            ],
+            "fps": 59.9,
+            "p95ms": 17,
+            "calls": 257,
+            "triangles": 413001,
+            "geometries": 224,
+            "textures": 138,
+            "loadedTiles": 9,
+            "materials": 162,
+            "targetMiB": 8.1,
+            "textureMiB": 46.9,
+            "renderbufferMiB": 1.9,
+            "glBufferMiB": 5.6,
+            "ms": 16723,
+            "backingMiB": 31.9,
+            "jsHeapMiB": 31.1,
+            "rendererPrivateMiB": 215.4,
+            "gpuProcessPrivateMiB": 498
+          },
+          {
+            "at": 36500,
+            "layer": "off",
+            "buildings": 0,
+            "shadowPixels": [
+              1024,
+              768
+            ],
+            "fps": 59.9,
+            "p95ms": 16.9,
+            "calls": 206,
+            "triangles": 373438,
+            "geometries": 230,
+            "textures": 143,
+            "loadedTiles": 4,
+            "materials": 179,
+            "targetMiB": 8.1,
+            "textureMiB": 47.6,
+            "renderbufferMiB": 1.9,
+            "glBufferMiB": 8.1,
+            "ms": 21894,
+            "backingMiB": 29.7,
+            "jsHeapMiB": 32.7,
+            "rendererPrivateMiB": 218.4,
+            "gpuProcessPrivateMiB": 502.7
+          },
+          {
+            "at": 141000,
+            "layer": "off",
+            "buildings": 0,
+            "shadowPixels": [
+              1024,
+              768
+            ],
+            "fps": 59.9,
+            "p95ms": 16.9,
+            "calls": 231,
+            "triangles": 288899,
+            "geometries": 237,
+            "textures": 146,
+            "loadedTiles": 6,
+            "materials": 189,
+            "targetMiB": 8.1,
+            "textureMiB": 48.7,
+            "renderbufferMiB": 1.9,
+            "glBufferMiB": 4.4,
+            "ms": 25998,
+            "backingMiB": 26.8,
+            "jsHeapMiB": 32,
+            "rendererPrivateMiB": 216.4,
+            "gpuProcessPrivateMiB": 502.8
+          },
+          {
+            "at": 590805.031,
+            "layer": "off",
+            "buildings": 0,
+            "shadowPixels": [
+              1024,
+              768
+            ],
+            "fps": 59.9,
+            "p95ms": 17,
+            "calls": 196,
+            "triangles": 327106,
+            "geometries": 242,
+            "textures": 150,
+            "loadedTiles": 8,
+            "materials": 196,
+            "targetMiB": 8.1,
+            "textureMiB": 49.9,
+            "renderbufferMiB": 1.9,
+            "glBufferMiB": 6.6,
+            "ms": 30302,
+            "backingMiB": 30,
+            "jsHeapMiB": 33,
+            "rendererPrivateMiB": 225.5,
+            "gpuProcessPrivateMiB": 503.8
+          },
+          {
+            "at": 4500,
+            "layer": "off",
+            "buildings": 0,
+            "shadowPixels": [
+              1024,
+              768
+            ],
+            "fps": 59.9,
+            "p95ms": 17,
+            "calls": 234,
+            "triangles": 352779,
+            "geometries": 225,
+            "textures": 150,
+            "loadedTiles": 6,
+            "materials": 192,
+            "targetMiB": 8.1,
+            "textureMiB": 49.9,
+            "renderbufferMiB": 1.9,
+            "glBufferMiB": 5.5,
+            "ms": 35390,
+            "backingMiB": 27.1,
+            "jsHeapMiB": 32.7,
+            "rendererPrivateMiB": 221.4,
+            "gpuProcessPrivateMiB": 501.4
+          }
+        ]
+      }
+    ],
+    "tools/profile.mjs --rural": [
+      {
+        "device": "desktop",
+        "resolution": [
+          1296,
+          782
+        ],
+        "samples": [
+          {
+            "at": 36500,
+            "layer": "off",
+            "buildings": 0,
+            "shadowPixels": [
+              2048,
+              1536,
+              1024
+            ],
+            "fps": 59.9,
+            "p95ms": 16.9,
+            "calls": 372,
+            "triangles": 808744,
+            "geometries": 267,
+            "textures": 173,
+            "loadedTiles": 4,
+            "materials": 180,
+            "targetMiB": 49.4,
+            "textureMiB": 109.4,
+            "renderbufferMiB": 7.9,
+            "glBufferMiB": 10.1,
+            "ms": 10855,
+            "backingMiB": 38.7,
+            "jsHeapMiB": 34.2,
+            "rendererPrivateMiB": 265.1,
+            "gpuProcessPrivateMiB": 675.1
+          },
+          {
+            "at": 248600,
+            "layer": "off",
+            "buildings": 0,
+            "shadowPixels": [
+              2048,
+              1536,
+              1024
+            ],
+            "fps": 59.9,
+            "p95ms": 16.8,
+            "calls": 382,
+            "triangles": 1604550,
+            "geometries": 259,
+            "textures": 178,
+            "loadedTiles": 4,
+            "materials": 186,
+            "targetMiB": 48.7,
+            "textureMiB": 111.5,
+            "renderbufferMiB": 7.2,
+            "glBufferMiB": 8.4,
+            "ms": 14892,
+            "backingMiB": 37.4,
+            "jsHeapMiB": 33.5,
+            "rendererPrivateMiB": 265.5,
+            "gpuProcessPrivateMiB": 648.4
+          },
+          {
+            "at": 250401,
+            "layer": "off",
+            "buildings": 0,
+            "shadowPixels": [
+              2048,
+              1536,
+              1024
+            ],
+            "fps": 59.9,
+            "p95ms": 16.8,
+            "calls": 502,
+            "triangles": 1936326,
+            "geometries": 261,
+            "textures": 187,
+            "loadedTiles": 6,
+            "materials": 188,
+            "targetMiB": 48.7,
+            "textureMiB": 120.5,
+            "renderbufferMiB": 7.2,
+            "glBufferMiB": 9,
+            "ms": 19012,
+            "backingMiB": 38.6,
+            "jsHeapMiB": 33.9,
+            "rendererPrivateMiB": 281,
+            "gpuProcessPrivateMiB": 665.3
+          },
+          {
+            "at": 253433,
+            "layer": "off",
+            "buildings": 0,
+            "shadowPixels": [
+              2048,
+              1536,
+              1024
+            ],
+            "fps": 59.9,
+            "p95ms": 16.8,
+            "calls": 378,
+            "triangles": 991878,
+            "geometries": 295,
+            "textures": 189,
+            "loadedTiles": 4,
+            "materials": 190,
+            "targetMiB": 48.7,
+            "textureMiB": 121.7,
+            "renderbufferMiB": 7.2,
+            "glBufferMiB": 9.6,
+            "ms": 22899,
+            "backingMiB": 36.7,
+            "jsHeapMiB": 34.2,
+            "rendererPrivateMiB": 272.5,
+            "gpuProcessPrivateMiB": 671.5
+          },
+          {
+            "at": 319815.129,
+            "layer": "off",
+            "buildings": 0,
+            "shadowPixels": [
+              2048,
+              1536,
+              1024
+            ],
+            "fps": 59.9,
+            "p95ms": 16.8,
+            "calls": 381,
+            "triangles": 883240,
+            "geometries": 301,
+            "textures": 189,
+            "loadedTiles": 6,
+            "materials": 192,
+            "targetMiB": 48.7,
+            "textureMiB": 121.7,
+            "renderbufferMiB": 7.2,
+            "glBufferMiB": 9.3,
+            "ms": 27089,
+            "backingMiB": 37.9,
+            "jsHeapMiB": 34.5,
+            "rendererPrivateMiB": 281.2,
+            "gpuProcessPrivateMiB": 674.9
+          },
+          {
+            "at": 341433.129,
+            "layer": "off",
+            "buildings": 0,
+            "shadowPixels": [
+              2048,
+              1536,
+              1024
+            ],
+            "fps": 59.9,
+            "p95ms": 16.8,
+            "calls": 348,
+            "triangles": 852421,
+            "geometries": 290,
+            "textures": 194,
+            "loadedTiles": 6,
+            "materials": 196,
+            "targetMiB": 49.4,
+            "textureMiB": 123.6,
+            "renderbufferMiB": 7.9,
+            "glBufferMiB": 9.4,
+            "ms": 31275,
+            "backingMiB": 36.5,
+            "jsHeapMiB": 34.6,
+            "rendererPrivateMiB": 280.1,
+            "gpuProcessPrivateMiB": 690.4
+          },
+          {
+            "at": 495561.129,
+            "layer": "off",
+            "buildings": 0,
+            "shadowPixels": [
+              2048,
+              1536,
+              1024
+            ],
+            "fps": 59.9,
+            "p95ms": 16.8,
+            "calls": 267,
+            "triangles": 1409189,
+            "geometries": 257,
+            "textures": 193,
+            "loadedTiles": 4,
+            "materials": 196,
+            "targetMiB": 48.7,
+            "textureMiB": 123.6,
+            "renderbufferMiB": 7.2,
+            "glBufferMiB": 9.1,
+            "ms": 35111,
+            "backingMiB": 34.8,
+            "jsHeapMiB": 34.4,
+            "rendererPrivateMiB": 276.7,
+            "gpuProcessPrivateMiB": 689.3
+          },
+          {
+            "at": 501982.129,
+            "layer": "off",
+            "buildings": 0,
+            "shadowPixels": [
+              2048,
+              1536,
+              1024
+            ],
+            "fps": 59.9,
+            "p95ms": 16.8,
+            "calls": 352,
+            "triangles": 845411,
+            "geometries": 282,
+            "textures": 195,
+            "loadedTiles": 9,
+            "materials": 196,
+            "targetMiB": 49.4,
+            "textureMiB": 123.6,
+            "renderbufferMiB": 7.9,
+            "glBufferMiB": 9.4,
+            "ms": 38951,
+            "backingMiB": 38.8,
+            "jsHeapMiB": 35.1,
+            "rendererPrivateMiB": 288.1,
+            "gpuProcessPrivateMiB": 695.9
+          },
+          {
+            "at": 551816.129,
+            "layer": "off",
+            "buildings": 0,
+            "shadowPixels": [
+              2048,
+              1536,
+              1024
+            ],
+            "fps": 59.9,
+            "p95ms": 16.8,
+            "calls": 431,
+            "triangles": 1072217,
+            "geometries": 288,
+            "textures": 195,
+            "loadedTiles": 4,
+            "materials": 197,
+            "targetMiB": 49.4,
+            "textureMiB": 123.6,
+            "renderbufferMiB": 7.9,
+            "glBufferMiB": 8.9,
+            "ms": 42787,
+            "backingMiB": 34.2,
+            "jsHeapMiB": 35,
+            "rendererPrivateMiB": 278.6,
+            "gpuProcessPrivateMiB": 705.9
+          },
+          {
+            "at": 36500,
+            "layer": "off",
+            "buildings": 0,
+            "shadowPixels": [
+              2048,
+              1536,
+              1024
+            ],
+            "fps": 59.9,
+            "p95ms": 16.8,
+            "calls": 432,
+            "triangles": 834611,
+            "geometries": 297,
+            "textures": 195,
+            "loadedTiles": 4,
+            "materials": 198,
+            "targetMiB": 49.4,
+            "textureMiB": 122.3,
+            "renderbufferMiB": 7.9,
+            "glBufferMiB": 13,
+            "ms": 46689,
+            "backingMiB": 37.5,
+            "jsHeapMiB": 36.4,
+            "rendererPrivateMiB": 288.9,
+            "gpuProcessPrivateMiB": 706.9
+          }
+        ]
+      },
+      {
+        "device": "touch",
+        "resolution": [
+          585,
+          1266
+        ],
+        "samples": [
+          {
+            "at": 36500,
+            "layer": "off",
+            "buildings": 0,
+            "shadowPixels": [
+              1024,
+              768
+            ],
+            "fps": 59.9,
+            "p95ms": 16.9,
+            "calls": 205,
+            "triangles": 373564,
+            "geometries": 228,
+            "textures": 140,
+            "loadedTiles": 4,
+            "materials": 170,
+            "targetMiB": 8.1,
+            "textureMiB": 47.2,
+            "renderbufferMiB": 1.9,
+            "glBufferMiB": 8.1,
+            "ms": 8468,
+            "backingMiB": 29.8,
+            "jsHeapMiB": 31.5,
+            "rendererPrivateMiB": 211.2,
+            "gpuProcessPrivateMiB": 549.2
+          },
+          {
+            "at": 248600,
+            "layer": "off",
+            "buildings": 0,
+            "shadowPixels": [
+              1024,
+              768
+            ],
+            "fps": 59.9,
+            "p95ms": 16.8,
+            "calls": 237,
+            "triangles": 482456,
+            "geometries": 214,
+            "textures": 145,
+            "loadedTiles": 4,
+            "materials": 174,
+            "targetMiB": 8.1,
+            "textureMiB": 48,
+            "renderbufferMiB": 1.9,
+            "glBufferMiB": 4.3,
+            "ms": 12356,
+            "backingMiB": 26.7,
+            "jsHeapMiB": 30.8,
+            "rendererPrivateMiB": 208.6,
+            "gpuProcessPrivateMiB": 511.5
+          },
+          {
+            "at": 250401,
+            "layer": "off",
+            "buildings": 0,
+            "shadowPixels": [
+              1024,
+              768
+            ],
+            "fps": 59.9,
+            "p95ms": 16.8,
+            "calls": 370,
+            "triangles": 816823,
+            "geometries": 223,
+            "textures": 153,
+            "loadedTiles": 6,
+            "materials": 175,
+            "targetMiB": 8.1,
+            "textureMiB": 49.3,
+            "renderbufferMiB": 1.9,
+            "glBufferMiB": 4.6,
+            "ms": 16593,
+            "backingMiB": 26.9,
+            "jsHeapMiB": 31.2,
+            "rendererPrivateMiB": 213.6,
+            "gpuProcessPrivateMiB": 507.9
+          },
+          {
+            "at": 253433,
+            "layer": "off",
+            "buildings": 0,
+            "shadowPixels": [
+              1024,
+              768
+            ],
+            "fps": 59.9,
+            "p95ms": 17,
+            "calls": 239,
+            "triangles": 512310,
+            "geometries": 235,
+            "textures": 153,
+            "loadedTiles": 4,
+            "materials": 175,
+            "targetMiB": 8.1,
+            "textureMiB": 49.3,
+            "renderbufferMiB": 1.9,
+            "glBufferMiB": 5.3,
+            "ms": 20396,
+            "backingMiB": 25.5,
+            "jsHeapMiB": 31.3,
+            "rendererPrivateMiB": 211.9,
+            "gpuProcessPrivateMiB": 504.9
+          },
+          {
+            "at": 319815.129,
+            "layer": "off",
+            "buildings": 0,
+            "shadowPixels": [
+              1024,
+              768
+            ],
+            "fps": 59.9,
+            "p95ms": 16.9,
+            "calls": 233,
+            "triangles": 369699,
+            "geometries": 240,
+            "textures": 153,
+            "loadedTiles": 6,
+            "materials": 177,
+            "targetMiB": 8.1,
+            "textureMiB": 49.3,
+            "renderbufferMiB": 1.9,
+            "glBufferMiB": 4.9,
+            "ms": 24183,
+            "backingMiB": 26.7,
+            "jsHeapMiB": 31.3,
+            "rendererPrivateMiB": 214.6,
+            "gpuProcessPrivateMiB": 505.5
+          },
+          {
+            "at": 341433.129,
+            "layer": "off",
+            "buildings": 0,
+            "shadowPixels": [
+              1024,
+              768
+            ],
+            "fps": 59.9,
+            "p95ms": 17,
+            "calls": 181,
+            "triangles": 348567,
+            "geometries": 238,
+            "textures": 159,
+            "loadedTiles": 6,
+            "materials": 184,
+            "targetMiB": 8.1,
+            "textureMiB": 50.4,
+            "renderbufferMiB": 1.9,
+            "glBufferMiB": 5.5,
+            "ms": 28288,
+            "backingMiB": 26.2,
+            "jsHeapMiB": 31.4,
+            "rendererPrivateMiB": 216.3,
+            "gpuProcessPrivateMiB": 512.8
+          },
+          {
+            "at": 495561.129,
+            "layer": "off",
+            "buildings": 0,
+            "shadowPixels": [
+              1024,
+              768
+            ],
+            "fps": 59.9,
+            "p95ms": 16.9,
+            "calls": 160,
+            "triangles": 405702,
+            "geometries": 210,
+            "textures": 159,
+            "loadedTiles": 4,
+            "materials": 184,
+            "targetMiB": 8.1,
+            "textureMiB": 50.4,
+            "renderbufferMiB": 1.9,
+            "glBufferMiB": 4.5,
+            "ms": 32108,
+            "backingMiB": 24.2,
+            "jsHeapMiB": 31.4,
+            "rendererPrivateMiB": 214.1,
+            "gpuProcessPrivateMiB": 509.1
+          },
+          {
+            "at": 501982.129,
+            "layer": "off",
+            "buildings": 0,
+            "shadowPixels": [
+              1024,
+              768
+            ],
+            "fps": 59.9,
+            "p95ms": 17,
+            "calls": 200,
+            "triangles": 343025,
+            "geometries": 231,
+            "textures": 159,
+            "loadedTiles": 9,
+            "materials": 184,
+            "targetMiB": 8.1,
+            "textureMiB": 50.4,
+            "renderbufferMiB": 1.9,
+            "glBufferMiB": 5.3,
+            "ms": 36263,
+            "backingMiB": 28.3,
+            "jsHeapMiB": 32,
+            "rendererPrivateMiB": 222.9,
+            "gpuProcessPrivateMiB": 507.8
+          },
+          {
+            "at": 551816.129,
+            "layer": "off",
+            "buildings": 0,
+            "shadowPixels": [
+              1024,
+              768
+            ],
+            "fps": 59.9,
+            "p95ms": 17,
+            "calls": 243,
+            "triangles": 449275,
+            "geometries": 228,
+            "textures": 159,
+            "loadedTiles": 4,
+            "materials": 184,
+            "targetMiB": 8.1,
+            "textureMiB": 50.4,
+            "renderbufferMiB": 1.9,
+            "glBufferMiB": 4.6,
+            "ms": 40049,
+            "backingMiB": 23.9,
+            "jsHeapMiB": 31.7,
+            "rendererPrivateMiB": 212,
+            "gpuProcessPrivateMiB": 510.9
+          },
+          {
+            "at": 36500,
+            "layer": "off",
+            "buildings": 0,
+            "shadowPixels": [
+              1024,
+              768
+            ],
+            "fps": 59.9,
+            "p95ms": 17,
+            "calls": 231,
+            "triangles": 384724,
+            "geometries": 241,
+            "textures": 159,
+            "loadedTiles": 4,
+            "materials": 185,
+            "targetMiB": 8.1,
+            "textureMiB": 50,
+            "renderbufferMiB": 1.9,
+            "glBufferMiB": 8.5,
+            "ms": 43870,
+            "backingMiB": 27.7,
+            "jsHeapMiB": 33.2,
+            "rendererPrivateMiB": 220.4,
+            "gpuProcessPrivateMiB": 508.7
+          }
+        ]
+      }
+    ],
+    "tools/stream.mjs": [
+      {
+        "start": 9914,
+        "length": 648,
+        "step": 0.62,
+        "frames": 1045,
+        "events": [
+          {
+            "m": 10046.06,
+            "ready": true,
+            "ms": 16.700000047683716
+          },
+          {
+            "m": 10178.12,
+            "ready": true,
+            "ms": 14.199999988079071
+          },
+          {
+            "m": 10310.18,
+            "ready": true,
+            "ms": 16.600000023841858
+          },
+          {
+            "m": 10442.24,
+            "ready": true,
+            "ms": 10.5
+          }
+        ],
+        "waits": 0,
+        "cpu": {
+          "median": 5.9,
+          "p95": 10.7,
+          "p99": 14.2,
+          "max": 40.1,
+          "over25": 1,
+          "over50": 0
+        },
+        "frame": {
+          "median": 16.7,
+          "p95": 16.8,
+          "p99": 17,
+          "max": 33.4,
+          "over25": 1,
+          "over50": 0
+        },
+        "costliest": [
+          {
+            "m": 10388.3,
+            "kind": "preparing",
+            "cpu": 40.1,
+            "frame": 33.4
+          },
+          {
+            "m": 10380.9,
+            "kind": "preparing",
+            "cpu": 24.4,
+            "frame": 16.6
+          },
+          {
+            "m": 10049.8,
+            "kind": "draw",
+            "cpu": 18.7,
+            "frame": 16.7
+          },
+          {
+            "m": 10377.1,
+            "kind": "preparing",
+            "cpu": 18,
+            "frame": 16.6
+          },
+          {
+            "m": 10392,
+            "kind": "near",
+            "cpu": 17.5,
+            "frame": 16.7
+          },
+          {
+            "m": 10046.1,
+            "kind": "landscape",
+            "cpu": 16.7,
+            "frame": 16.7
+          },
+          {
+            "m": 10310.2,
+            "kind": "landscape",
+            "cpu": 16.6,
+            "frame": 16.7
+          },
+          {
+            "m": 10373.4,
+            "kind": "preparing",
+            "cpu": 15.5,
+            "frame": 16.7
+          }
+        ],
+        "slowest": [
+          {
+            "m": 10388.3,
+            "kind": "preparing",
+            "cpu": 40.1,
+            "frame": 33.4
+          },
+          {
+            "m": 10052.9,
+            "kind": "draw",
+            "cpu": 3.7,
+            "frame": 17.1
+          },
+          {
+            "m": 10168.2,
+            "kind": "draw",
+            "cpu": 4.4,
+            "frame": 17.1
+          },
+          {
+            "m": 10307.1,
+            "kind": "draw",
+            "cpu": 4.5,
+            "frame": 17.1
+          },
+          {
+            "m": 10344.3,
+            "kind": "draw",
+            "cpu": 4.7,
+            "frame": 17.1
+          },
+          {
+            "m": 10459,
+            "kind": "draw",
+            "cpu": 5.2,
+            "frame": 17.1
+          },
+          {
+            "m": 10537.1,
+            "kind": "draw",
+            "cpu": 5.7,
+            "frame": 17.1
+          },
+          {
+            "m": 10070.9,
+            "kind": "draw",
+            "cpu": 9.4,
+            "frame": 17
+          }
+        ],
+        "chunks": 8,
+        "tiles": 6,
+        "device": "desktop",
+        "jsMiB": 35.08,
+        "backingMiB": 46.37
+      },
+      {
+        "start": 36278,
+        "length": 428,
+        "step": 0.62,
+        "frames": 690,
+        "events": [
+          {
+            "m": 36410.06,
+            "ready": true,
+            "ms": 36.09999996423721
+          },
+          {
+            "m": 36542.12,
+            "ready": true,
+            "ms": 19.400000035762787
+          },
+          {
+            "m": 36674.18,
+            "ready": true,
+            "ms": 16.899999976158142
+          }
+        ],
+        "waits": 0,
+        "cpu": {
+          "median": 7.1,
+          "p95": 11.8,
+          "p99": 20.2,
+          "max": 36.1,
+          "over25": 1,
+          "over50": 0
+        },
+        "frame": {
+          "median": 16.7,
+          "p95": 16.8,
+          "p99": 16.9,
+          "max": 33.4,
+          "over25": 1,
+          "over50": 0
+        },
+        "costliest": [
+          {
+            "m": 36410.1,
+            "kind": "landscape",
+            "cpu": 36.1,
+            "frame": 33.4
+          },
+          {
+            "m": 36312.1,
+            "kind": "near",
+            "cpu": 24.1,
+            "frame": 16.6
+          },
+          {
+            "m": 36350.5,
+            "kind": "preparing",
+            "cpu": 22.2,
+            "frame": 16.7
+          },
+          {
+            "m": 36632,
+            "kind": "near",
+            "cpu": 22.1,
+            "frame": 16.6
+          },
+          {
+            "m": 36568.2,
+            "kind": "near",
+            "cpu": 21.6,
+            "frame": 16.7
+          },
+          {
+            "m": 36279.2,
+            "kind": "draw",
+            "cpu": 20.8,
+            "frame": 16.6
+          },
+          {
+            "m": 36357.4,
+            "kind": "preparing",
+            "cpu": 20.7,
+            "frame": 16.7
+          },
+          {
+            "m": 36504.3,
+            "kind": "near",
+            "cpu": 20.2,
+            "frame": 16.7
+          }
+        ],
+        "slowest": [
+          {
+            "m": 36410.1,
+            "kind": "landscape",
+            "cpu": 36.1,
+            "frame": 33.4
+          },
+          {
+            "m": 36297.8,
+            "kind": "draw",
+            "cpu": 6.8,
+            "frame": 17.1
+          },
+          {
+            "m": 36534.7,
+            "kind": "draw",
+            "cpu": 6.2,
+            "frame": 17
+          },
+          {
+            "m": 36292.9,
+            "kind": "draw",
+            "cpu": 9.9,
+            "frame": 16.9
+          },
+          {
+            "m": 36304,
+            "kind": "draw",
+            "cpu": 7.6,
+            "frame": 16.9
+          },
+          {
+            "m": 36308.4,
+            "kind": "draw",
+            "cpu": 6.4,
+            "frame": 16.9
+          },
+          {
+            "m": 36318.3,
+            "kind": "draw",
+            "cpu": 5.6,
+            "frame": 16.9
+          },
+          {
+            "m": 36382.8,
+            "kind": "draw",
+            "cpu": 4.9,
+            "frame": 16.9
+          }
+        ],
+        "chunks": 8,
+        "tiles": 4,
+        "device": "desktop",
+        "jsMiB": 38.29,
+        "backingMiB": 53.73
+      },
+      {
+        "start": 248092,
+        "length": 428,
+        "step": 0.62,
+        "frames": 690,
+        "events": [
+          {
+            "m": 248224.06,
+            "ready": true,
+            "ms": 7.399999976158142
+          },
+          {
+            "m": 248356.12,
+            "ready": true,
+            "ms": 9.800000011920929
+          },
+          {
+            "m": 248488.18,
+            "ready": true,
+            "ms": 10.199999988079071
+          }
+        ],
+        "waits": 0,
+        "cpu": {
+          "median": 6.4,
+          "p95": 11.4,
+          "p99": 14,
+          "max": 26,
+          "over25": 1,
+          "over50": 0
+        },
+        "frame": {
+          "median": 16.7,
+          "p95": 16.8,
+          "p99": 16.9,
+          "max": 17.1,
+          "over25": 0,
+          "over50": 0
+        },
+        "costliest": [
+          {
+            "m": 248472.1,
+            "kind": "near",
+            "cpu": 26,
+            "frame": 16.8
+          },
+          {
+            "m": 248216,
+            "kind": "near",
+            "cpu": 24.8,
+            "frame": 16.8
+          },
+          {
+            "m": 248408.2,
+            "kind": "near",
+            "cpu": 24.3,
+            "frame": 16.7
+          },
+          {
+            "m": 248152.1,
+            "kind": "near",
+            "cpu": 23.6,
+            "frame": 16.8
+          },
+          {
+            "m": 248280.5,
+            "kind": "near",
+            "cpu": 22.4,
+            "frame": 16.8
+          },
+          {
+            "m": 248344.3,
+            "kind": "near",
+            "cpu": 19.3,
+            "frame": 16.8
+          },
+          {
+            "m": 248453.5,
+            "kind": "draw",
+            "cpu": 14.1,
+            "frame": 16.8
+          },
+          {
+            "m": 248441.1,
+            "kind": "draw",
+            "cpu": 14,
+            "frame": 16.6
+          }
+        ],
+        "slowest": [
+          {
+            "m": 248255.7,
+            "kind": "draw",
+            "cpu": 6.2,
+            "frame": 17.1
+          },
+          {
+            "m": 248220.3,
+            "kind": "draw",
+            "cpu": 4.5,
+            "frame": 17
+          },
+          {
+            "m": 248230.3,
+            "kind": "draw",
+            "cpu": 5.6,
+            "frame": 17
+          },
+          {
+            "m": 248119.9,
+            "kind": "draw",
+            "cpu": 5.8,
+            "frame": 16.9
+          },
+          {
+            "m": 248126.1,
+            "kind": "draw",
+            "cpu": 5.3,
+            "frame": 16.9
+          },
+          {
+            "m": 248128.6,
+            "kind": "end",
+            "cpu": 5.8,
+            "frame": 16.9
+          },
+          {
+            "m": 248136,
+            "kind": "draw",
+            "cpu": 4.4,
+            "frame": 16.9
+          },
+          {
+            "m": 248139.7,
+            "kind": "draw",
+            "cpu": 5,
+            "frame": 16.9
+          }
+        ],
+        "chunks": 8,
+        "tiles": 4,
+        "device": "desktop",
+        "jsMiB": 37.52,
+        "backingMiB": 50.3
+      },
+      {
+        "start": 484536,
+        "length": 428,
+        "step": 0.62,
+        "frames": 690,
+        "events": [
+          {
+            "m": 484668.06,
+            "ready": true,
+            "ms": 8
+          },
+          {
+            "m": 484800.12,
+            "ready": true,
+            "ms": 8.600000023841858
+          },
+          {
+            "m": 484932.18,
+            "ready": true,
+            "ms": 9
+          }
+        ],
+        "waits": 0,
+        "cpu": {
+          "median": 5.3,
+          "p95": 9.5,
+          "p99": 12,
+          "max": 23.8,
+          "over25": 0,
+          "over50": 0
+        },
+        "frame": {
+          "median": 16.7,
+          "p95": 16.8,
+          "p99": 17,
+          "max": 17.1,
+          "over25": 0,
+          "over50": 0
+        },
+        "costliest": [
+          {
+            "m": 484568.2,
+            "kind": "near",
+            "cpu": 23.8,
+            "frame": 16.7
+          },
+          {
+            "m": 484760.4,
+            "kind": "near",
+            "cpu": 22,
+            "frame": 16.7
+          },
+          {
+            "m": 484888.2,
+            "kind": "near",
+            "cpu": 20.7,
+            "frame": 16.6
+          },
+          {
+            "m": 484952,
+            "kind": "near",
+            "cpu": 19.9,
+            "frame": 16.6
+          },
+          {
+            "m": 484824.3,
+            "kind": "near",
+            "cpu": 18.3,
+            "frame": 16.7
+          },
+          {
+            "m": 484596.8,
+            "kind": "preparing",
+            "cpu": 15,
+            "frame": 16.6
+          },
+          {
+            "m": 484605.4,
+            "kind": "preparing",
+            "cpu": 12.2,
+            "frame": 16.7
+          },
+          {
+            "m": 484604.8,
+            "kind": "preparing",
+            "cpu": 12,
+            "frame": 16.7
+          }
+        ],
+        "slowest": [
+          {
+            "m": 484778.4,
+            "kind": "draw",
+            "cpu": 4,
+            "frame": 17.1
+          },
+          {
+            "m": 484602.3,
+            "kind": "preparing",
+            "cpu": 8.3,
+            "frame": 17
+          },
+          {
+            "m": 484612.3,
+            "kind": "draw",
+            "cpu": 4.6,
+            "frame": 17
+          },
+          {
+            "m": 484639.5,
+            "kind": "draw",
+            "cpu": 3.5,
+            "frame": 17
+          },
+          {
+            "m": 484713.9,
+            "kind": "draw",
+            "cpu": 3.7,
+            "frame": 17
+          },
+          {
+            "m": 484739.4,
+            "kind": "draw",
+            "cpu": 3.3,
+            "frame": 17
+          },
+          {
+            "m": 484753,
+            "kind": "draw",
+            "cpu": 2.8,
+            "frame": 17
+          },
+          {
+            "m": 484790.2,
+            "kind": "draw",
+            "cpu": 3.4,
+            "frame": 17
+          }
+        ],
+        "chunks": 8,
+        "tiles": 6,
+        "device": "desktop",
+        "jsMiB": 37.54,
+        "backingMiB": 50.1
+      },
+      {
+        "start": 582986,
+        "length": 428,
+        "step": 0.62,
+        "frames": 690,
+        "events": [
+          {
+            "m": 583118.06,
+            "ready": true,
+            "ms": 13.899999976158142
+          },
+          {
+            "m": 583250.12,
+            "ready": true,
+            "ms": 11
+          },
+          {
+            "m": 583382.18,
+            "ready": true,
+            "ms": 11.699999988079071
+          }
+        ],
+        "waits": 0,
+        "cpu": {
+          "median": 6.3,
+          "p95": 10.2,
+          "p99": 15.4,
+          "max": 34,
+          "over25": 2,
+          "over50": 0
+        },
+        "frame": {
+          "median": 16.7,
+          "p95": 16.8,
+          "p99": 16.9,
+          "max": 33.4,
+          "over25": 1,
+          "over50": 0
+        },
+        "costliest": [
+          {
+            "m": 583192.5,
+            "kind": "near",
+            "cpu": 34,
+            "frame": 33.4
+          },
+          {
+            "m": 583064.1,
+            "kind": "near",
+            "cpu": 25.1,
+            "frame": 16.6
+          },
+          {
+            "m": 583320.2,
+            "kind": "near",
+            "cpu": 22.8,
+            "frame": 16.7
+          },
+          {
+            "m": 583000.3,
+            "kind": "near",
+            "cpu": 19.9,
+            "frame": 16.7
+          },
+          {
+            "m": 583384,
+            "kind": "near",
+            "cpu": 19.3,
+            "frame": 16.7
+          },
+          {
+            "m": 583256.3,
+            "kind": "near",
+            "cpu": 17.6,
+            "frame": 16.7
+          },
+          {
+            "m": 583128.6,
+            "kind": "near",
+            "cpu": 16.6,
+            "frame": 16.7
+          },
+          {
+            "m": 583055.4,
+            "kind": "preparing",
+            "cpu": 15.4,
+            "frame": 16.7
+          }
+        ],
+        "slowest": [
+          {
+            "m": 583192.5,
+            "kind": "near",
+            "cpu": 34,
+            "frame": 33.4
+          },
+          {
+            "m": 583025.1,
+            "kind": "draw",
+            "cpu": 6.8,
+            "frame": 17.1
+          },
+          {
+            "m": 583353,
+            "kind": "draw",
+            "cpu": 3.6,
+            "frame": 17.1
+          },
+          {
+            "m": 582995.3,
+            "kind": "draw",
+            "cpu": 5.8,
+            "frame": 17
+          },
+          {
+            "m": 583154,
+            "kind": "draw",
+            "cpu": 7.2,
+            "frame": 17
+          },
+          {
+            "m": 583278.6,
+            "kind": "draw",
+            "cpu": 4.2,
+            "frame": 17
+          },
+          {
+            "m": 583366.7,
+            "kind": "draw",
+            "cpu": 3.7,
+            "frame": 17
+          },
+          {
+            "m": 583033.7,
+            "kind": "draw",
+            "cpu": 5.9,
+            "frame": 16.9
+          }
+        ],
+        "chunks": 9,
+        "tiles": 4,
+        "device": "desktop",
+        "jsMiB": 38.33,
+        "backingMiB": 50.33
+      },
+      {
+        "start": 9914,
+        "length": 648,
+        "step": 0.62,
+        "frames": 1045,
+        "events": [
+          {
+            "m": 10046.06,
+            "ready": true,
+            "ms": 8.599999964237213
+          },
+          {
+            "m": 10178.12,
+            "ready": true,
+            "ms": 6.5
+          },
+          {
+            "m": 10310.18,
+            "ready": true,
+            "ms": 15.5
+          },
+          {
+            "m": 10442.24,
+            "ready": true,
+            "ms": 6
+          }
+        ],
+        "waits": 0,
+        "cpu": {
+          "median": 3.1,
+          "p95": 5.9,
+          "p99": 7.6,
+          "max": 15.5,
+          "over25": 0,
+          "over50": 0
+        },
+        "frame": {
+          "median": 16.7,
+          "p95": 17,
+          "p99": 17.1,
+          "max": 17.1,
+          "over25": 0,
+          "over50": 0
+        },
+        "costliest": [
+          {
+            "m": 10310.2,
+            "kind": "landscape",
+            "cpu": 15.5,
+            "frame": 16.5
+          },
+          {
+            "m": 10112.4,
+            "kind": "end",
+            "cpu": 11.5,
+            "frame": 16.7
+          },
+          {
+            "m": 10376.5,
+            "kind": "preparing",
+            "cpu": 10.2,
+            "frame": 16.7
+          },
+          {
+            "m": 10508,
+            "kind": "preparing",
+            "cpu": 10,
+            "frame": 16.8
+          },
+          {
+            "m": 10373.4,
+            "kind": "preparing",
+            "cpu": 9.7,
+            "frame": 16.7
+          },
+          {
+            "m": 9984.7,
+            "kind": "preparing",
+            "cpu": 9.1,
+            "frame": 16.8
+          },
+          {
+            "m": 10328.2,
+            "kind": "near",
+            "cpu": 9,
+            "frame": 16.7
+          },
+          {
+            "m": 10046.1,
+            "kind": "landscape",
+            "cpu": 8.6,
+            "frame": 16.6
+          }
+        ],
+        "slowest": [
+          {
+            "m": 9936.3,
+            "kind": "draw",
+            "cpu": 3.4,
+            "frame": 17.1
+          },
+          {
+            "m": 9946.2,
+            "kind": "draw",
+            "cpu": 3.3,
+            "frame": 17.1
+          },
+          {
+            "m": 9971.7,
+            "kind": "draw",
+            "cpu": 3.2,
+            "frame": 17.1
+          },
+          {
+            "m": 9983.4,
+            "kind": "preparing",
+            "cpu": 5.8,
+            "frame": 17.1
+          },
+          {
+            "m": 9989,
+            "kind": "preparing",
+            "cpu": 6.8,
+            "frame": 17.1
+          },
+          {
+            "m": 10059.7,
+            "kind": "draw",
+            "cpu": 3.1,
+            "frame": 17.1
+          },
+          {
+            "m": 10071.5,
+            "kind": "draw",
+            "cpu": 4,
+            "frame": 17.1
+          },
+          {
+            "m": 10085.1,
+            "kind": "draw",
+            "cpu": 3.6,
+            "frame": 17.1
+          }
+        ],
+        "chunks": 6,
+        "tiles": 6,
+        "device": "touch",
+        "jsMiB": 32.6,
+        "backingMiB": 36.06
+      },
+      {
+        "start": 36278,
+        "length": 428,
+        "step": 0.62,
+        "frames": 690,
+        "events": [
+          {
+            "m": 36410.06,
+            "ready": true,
+            "ms": 14.5
+          },
+          {
+            "m": 36542.12,
+            "ready": true,
+            "ms": 10.199999988079071
+          },
+          {
+            "m": 36674.18,
+            "ready": true,
+            "ms": 17.5
+          }
+        ],
+        "waits": 0,
+        "cpu": {
+          "median": 4.2,
+          "p95": 8.8,
+          "p99": 13.5,
+          "max": 26.4,
+          "over25": 1,
+          "over50": 0
+        },
+        "frame": {
+          "median": 16.7,
+          "p95": 16.8,
+          "p99": 16.9,
+          "max": 17,
+          "over25": 0,
+          "over50": 0
+        },
+        "costliest": [
+          {
+            "m": 36654.3,
+            "kind": "far",
+            "cpu": 26.4,
+            "frame": 16.8
+          },
+          {
+            "m": 36674.2,
+            "kind": "landscape",
+            "cpu": 17.5,
+            "frame": 16.6
+          },
+          {
+            "m": 36478.9,
+            "kind": "preparing",
+            "cpu": 15.6,
+            "frame": 16.7
+          },
+          {
+            "m": 36485.1,
+            "kind": "preparing",
+            "cpu": 15.1,
+            "frame": 16.6
+          },
+          {
+            "m": 36410.1,
+            "kind": "landscape",
+            "cpu": 14.5,
+            "frame": 16.8
+          },
+          {
+            "m": 36611.6,
+            "kind": "preparing",
+            "cpu": 14.3,
+            "frame": 16.7
+          },
+          {
+            "m": 36485.7,
+            "kind": "draw",
+            "cpu": 14,
+            "frame": 16.8
+          },
+          {
+            "m": 36632,
+            "kind": "near",
+            "cpu": 13.5,
+            "frame": 16.6
+          }
+        ],
+        "slowest": [
+          {
+            "m": 36315.2,
+            "kind": "draw",
+            "cpu": 3.1,
+            "frame": 17
+          },
+          {
+            "m": 36328.8,
+            "kind": "draw",
+            "cpu": 3,
+            "frame": 17
+          },
+          {
+            "m": 36391.5,
+            "kind": "draw",
+            "cpu": 3.5,
+            "frame": 17
+          },
+          {
+            "m": 36430.5,
+            "kind": "draw",
+            "cpu": 3.1,
+            "frame": 17
+          },
+          {
+            "m": 36444.2,
+            "kind": "draw",
+            "cpu": 3,
+            "frame": 17
+          },
+          {
+            "m": 36520.4,
+            "kind": "draw",
+            "cpu": 3.7,
+            "frame": 17
+          },
+          {
+            "m": 36420.6,
+            "kind": "draw",
+            "cpu": 3,
+            "frame": 16.9
+          },
+          {
+            "m": 36446,
+            "kind": "draw",
+            "cpu": 2.8,
+            "frame": 16.9
+          }
+        ],
+        "chunks": 6,
+        "tiles": 4,
+        "device": "touch",
+        "jsMiB": 34.43,
+        "backingMiB": 32.9
+      },
+      {
+        "start": 248092,
+        "length": 428,
+        "step": 0.62,
+        "frames": 690,
+        "events": [
+          {
+            "m": 248224.06,
+            "ready": true,
+            "ms": 7.399999976158142
+          },
+          {
+            "m": 248356.12,
+            "ready": true,
+            "ms": 5.5
+          },
+          {
+            "m": 248488.18,
+            "ready": true,
+            "ms": 5.599999964237213
+          }
+        ],
+        "waits": 0,
+        "cpu": {
+          "median": 3.7,
+          "p95": 6.9,
+          "p99": 10.1,
+          "max": 14.7,
+          "over25": 0,
+          "over50": 0
+        },
+        "frame": {
+          "median": 16.7,
+          "p95": 16.8,
+          "p99": 17,
+          "max": 17.1,
+          "over25": 0,
+          "over50": 0
+        },
+        "costliest": [
+          {
+            "m": 248152.1,
+            "kind": "near",
+            "cpu": 14.7,
+            "frame": 16.7
+          },
+          {
+            "m": 248344.3,
+            "kind": "near",
+            "cpu": 13.7,
+            "frame": 16.7
+          },
+          {
+            "m": 248472.1,
+            "kind": "near",
+            "cpu": 13.5,
+            "frame": 16.7
+          },
+          {
+            "m": 248408.2,
+            "kind": "near",
+            "cpu": 12.5,
+            "frame": 16.7
+          },
+          {
+            "m": 248280.5,
+            "kind": "near",
+            "cpu": 11.8,
+            "frame": 16.7
+          },
+          {
+            "m": 248216,
+            "kind": "near",
+            "cpu": 11.2,
+            "frame": 16.6
+          },
+          {
+            "m": 248110,
+            "kind": "draw",
+            "cpu": 10.2,
+            "frame": 16.5
+          },
+          {
+            "m": 248110.6,
+            "kind": "far",
+            "cpu": 10.1,
+            "frame": 16.7
+          }
+        ],
+        "slowest": [
+          {
+            "m": 248206.7,
+            "kind": "draw",
+            "cpu": 3.5,
+            "frame": 17.1
+          },
+          {
+            "m": 248218.5,
+            "kind": "draw",
+            "cpu": 3.8,
+            "frame": 17.1
+          },
+          {
+            "m": 248220.3,
+            "kind": "draw",
+            "cpu": 2.9,
+            "frame": 17.1
+          },
+          {
+            "m": 248232.1,
+            "kind": "draw",
+            "cpu": 3.4,
+            "frame": 17.1
+          },
+          {
+            "m": 248234,
+            "kind": "draw",
+            "cpu": 3.4,
+            "frame": 17.1
+          },
+          {
+            "m": 248243.9,
+            "kind": "draw",
+            "cpu": 3.2,
+            "frame": 17.1
+          },
+          {
+            "m": 248281.1,
+            "kind": "draw",
+            "cpu": 2.6,
+            "frame": 17.1
+          },
+          {
+            "m": 248134.2,
+            "kind": "draw",
+            "cpu": 5,
+            "frame": 17
+          }
+        ],
+        "chunks": 6,
+        "tiles": 4,
+        "device": "touch",
+        "jsMiB": 34.01,
+        "backingMiB": 32.82
+      },
+      {
+        "start": 484536,
+        "length": 428,
+        "step": 0.62,
+        "frames": 690,
+        "events": [
+          {
+            "m": 484668.06,
+            "ready": true,
+            "ms": 5.199999988079071
+          },
+          {
+            "m": 484800.12,
+            "ready": true,
+            "ms": 4.5
+          },
+          {
+            "m": 484932.18,
+            "ready": true,
+            "ms": 5.300000011920929
+          }
+        ],
+        "waits": 0,
+        "cpu": {
+          "median": 3.1,
+          "p95": 5.9,
+          "p99": 7.2,
+          "max": 11.6,
+          "over25": 0,
+          "over50": 0
+        },
+        "frame": {
+          "median": 16.7,
+          "p95": 17,
+          "p99": 17.1,
+          "max": 17.2,
+          "over25": 0,
+          "over50": 0
+        },
+        "costliest": [
+          {
+            "m": 484824.3,
+            "kind": "near",
+            "cpu": 11.6,
+            "frame": 16.8
+          },
+          {
+            "m": 484952,
+            "kind": "near",
+            "cpu": 11.3,
+            "frame": 16.7
+          },
+          {
+            "m": 484760.4,
+            "kind": "near",
+            "cpu": 10.9,
+            "frame": 16.6
+          },
+          {
+            "m": 484696.6,
+            "kind": "near",
+            "cpu": 10.4,
+            "frame": 16.6
+          },
+          {
+            "m": 484888.2,
+            "kind": "near",
+            "cpu": 10.3,
+            "frame": 16.6
+          },
+          {
+            "m": 484568.2,
+            "kind": "near",
+            "cpu": 10.2,
+            "frame": 16.4
+          },
+          {
+            "m": 484866.5,
+            "kind": "preparing",
+            "cpu": 8.4,
+            "frame": 16.7
+          },
+          {
+            "m": 484603.6,
+            "kind": "draw",
+            "cpu": 7.2,
+            "frame": 16.3
+          }
+        ],
+        "slowest": [
+          {
+            "m": 484945.2,
+            "kind": "draw",
+            "cpu": 3.8,
+            "frame": 17.2
+          },
+          {
+            "m": 484603,
+            "kind": "preparing",
+            "cpu": 6.1,
+            "frame": 17.1
+          },
+          {
+            "m": 484792.7,
+            "kind": "draw",
+            "cpu": 3.2,
+            "frame": 17.1
+          },
+          {
+            "m": 484806.3,
+            "kind": "draw",
+            "cpu": 2.7,
+            "frame": 17.1
+          },
+          {
+            "m": 484808.2,
+            "kind": "draw",
+            "cpu": 2.3,
+            "frame": 17.1
+          },
+          {
+            "m": 484831.7,
+            "kind": "draw",
+            "cpu": 4.1,
+            "frame": 17.1
+          },
+          {
+            "m": 484847.2,
+            "kind": "draw",
+            "cpu": 3.1,
+            "frame": 17.1
+          },
+          {
+            "m": 484868.9,
+            "kind": "draw",
+            "cpu": 3.8,
+            "frame": 17.1
+          }
+        ],
+        "chunks": 6,
+        "tiles": 6,
+        "device": "touch",
+        "jsMiB": 34,
+        "backingMiB": 33.75
+      },
+      {
+        "start": 582986,
+        "length": 428,
+        "step": 0.62,
+        "frames": 690,
+        "events": [
+          {
+            "m": 583118.06,
+            "ready": true,
+            "ms": 8.199999988079071
+          },
+          {
+            "m": 583250.12,
+            "ready": true,
+            "ms": 7.700000047683716
+          },
+          {
+            "m": 583382.18,
+            "ready": true,
+            "ms": 7.899999976158142
+          }
+        ],
+        "waits": 0,
+        "cpu": {
+          "median": 3.5,
+          "p95": 6.4,
+          "p99": 11,
+          "max": 14.4,
+          "over25": 0,
+          "over50": 0
+        },
+        "frame": {
+          "median": 16.7,
+          "p95": 16.8,
+          "p99": 17,
+          "max": 17.1,
+          "over25": 0,
+          "over50": 0
+        },
+        "costliest": [
+          {
+            "m": 583384,
+            "kind": "near",
+            "cpu": 14.4,
+            "frame": 16.7
+          },
+          {
+            "m": 583320.2,
+            "kind": "near",
+            "cpu": 14.1,
+            "frame": 16.7
+          },
+          {
+            "m": 583054.8,
+            "kind": "preparing",
+            "cpu": 12.6,
+            "frame": 16.7
+          },
+          {
+            "m": 583186.9,
+            "kind": "preparing",
+            "cpu": 12,
+            "frame": 16.8
+          },
+          {
+            "m": 583256.3,
+            "kind": "near",
+            "cpu": 11.5,
+            "frame": 16.6
+          },
+          {
+            "m": 583064.1,
+            "kind": "near",
+            "cpu": 11.3,
+            "frame": 16.6
+          },
+          {
+            "m": 583000.3,
+            "kind": "near",
+            "cpu": 11.1,
+            "frame": 16.7
+          },
+          {
+            "m": 583192.5,
+            "kind": "near",
+            "cpu": 11,
+            "frame": 16.7
+          }
+        ],
+        "slowest": [
+          {
+            "m": 583060.4,
+            "kind": "draw",
+            "cpu": 3.4,
+            "frame": 17.1
+          },
+          {
+            "m": 583162.1,
+            "kind": "draw",
+            "cpu": 3.2,
+            "frame": 17.1
+          },
+          {
+            "m": 583199.3,
+            "kind": "draw",
+            "cpu": 2.8,
+            "frame": 17.1
+          },
+          {
+            "m": 583201.1,
+            "kind": "draw",
+            "cpu": 2.9,
+            "frame": 17.1
+          },
+          {
+            "m": 583351.8,
+            "kind": "draw",
+            "cpu": 2.8,
+            "frame": 17.1
+          },
+          {
+            "m": 583390.9,
+            "kind": "draw",
+            "cpu": 2.9,
+            "frame": 17.1
+          },
+          {
+            "m": 583163.9,
+            "kind": "draw",
+            "cpu": 2.9,
+            "frame": 17
+          },
+          {
+            "m": 583203,
+            "kind": "draw",
+            "cpu": 2.9,
+            "frame": 17
+          }
+        ],
+        "chunks": 7,
+        "tiles": 4,
+        "device": "touch",
+        "jsMiB": 34.82,
+        "backingMiB": 34.12
+      }
+    ],
+    "tools/stress.mjs": {
+      "rows": [
+        {
+          "label": "start",
+          "geometries": 324,
+          "textures": 159,
+          "shaders": 76,
+          "registered": 158,
+          "active": 3032,
+          "all": 6399,
+          "sections": 8,
+          "tiles": 4,
+          "glError": 0,
+          "js": 30.4,
+          "external": 43.1
+        },
+        {
+          "label": "low-0",
+          "geometries": 242,
+          "textures": 148,
+          "shaders": 73,
+          "registered": 177,
+          "active": 2061,
+          "all": 9965,
+          "sections": 6,
+          "tiles": 4,
+          "glError": 0,
+          "js": 32.9,
+          "external": 37.5
+        },
+        {
+          "label": "town-0",
+          "geometries": 251,
+          "textures": 180,
+          "shaders": 86,
+          "registered": 187,
+          "active": 1467,
+          "all": 7768,
+          "sections": 8,
+          "tiles": 6,
+          "glError": 0,
+          "js": 33.5,
+          "external": 36.6
+        },
+        {
+          "label": "pass-0",
+          "geometries": 259,
+          "textures": 192,
+          "shaders": 87,
+          "registered": 190,
+          "active": 1486,
+          "all": 10408,
+          "sections": 8,
+          "tiles": 6,
+          "glError": 0,
+          "js": 33.5,
+          "external": 34.8
+        },
+        {
+          "label": "orchard-0",
+          "geometries": 294,
+          "textures": 194,
+          "shaders": 87,
+          "registered": 192,
+          "active": 2879,
+          "all": 10254,
+          "sections": 9,
+          "tiles": 4,
+          "glError": 0,
+          "js": 33.6,
+          "external": 33.5
+        },
+        {
+          "label": "greenhouses-0",
+          "geometries": 280,
+          "textures": 195,
+          "shaders": 87,
+          "registered": 192,
+          "active": 1220,
+          "all": 5749,
+          "sections": 8,
+          "tiles": 9,
+          "glError": 0,
+          "js": 34.1,
+          "external": 36.8
+        },
+        {
+          "label": "rice-0",
+          "geometries": 300,
+          "textures": 194,
+          "shaders": 87,
+          "registered": 192,
+          "active": 1187,
+          "all": 3535,
+          "sections": 8,
+          "tiles": 6,
+          "glError": 0,
+          "js": 34,
+          "external": 34.2
+        },
+        {
+          "label": "junction-0",
+          "geometries": 285,
+          "textures": 195,
+          "shaders": 87,
+          "registered": 194,
+          "active": 1865,
+          "all": 6168,
+          "sections": 9,
+          "tiles": 6,
+          "glError": 0,
+          "js": 34.2,
+          "external": 35.1
+        },
+        {
+          "label": "back-0",
+          "geometries": 361,
+          "textures": 197,
+          "shaders": 87,
+          "registered": 196,
+          "active": 3032,
+          "all": 6399,
+          "sections": 8,
+          "tiles": 4,
+          "glError": 0,
+          "js": 35,
+          "external": 35.6
+        },
+        {
+          "label": "low-1",
+          "geometries": 270,
+          "textures": 169,
+          "shaders": 78,
+          "registered": 195,
+          "active": 2061,
+          "all": 9965,
+          "sections": 6,
+          "tiles": 4,
+          "glError": 0,
+          "js": 35.2,
+          "external": 34.8
+        },
+        {
+          "label": "town-1",
+          "geometries": 270,
+          "textures": 194,
+          "shaders": 87,
+          "registered": 195,
+          "active": 1467,
+          "all": 7768,
+          "sections": 8,
+          "tiles": 6,
+          "glError": 0,
+          "js": 34.9,
+          "external": 36.3
+        },
+        {
+          "label": "pass-1",
+          "geometries": 260,
+          "textures": 194,
+          "shaders": 87,
+          "registered": 194,
+          "active": 1486,
+          "all": 10408,
+          "sections": 8,
+          "tiles": 6,
+          "glError": 0,
+          "js": 34.5,
+          "external": 35.3
+        },
+        {
+          "label": "orchard-1",
+          "geometries": 294,
+          "textures": 194,
+          "shaders": 87,
+          "registered": 194,
+          "active": 2879,
+          "all": 10254,
+          "sections": 9,
+          "tiles": 4,
+          "glError": 0,
+          "js": 34.5,
+          "external": 34.1
+        },
+        {
+          "label": "greenhouses-1",
+          "geometries": 280,
+          "textures": 195,
+          "shaders": 87,
+          "registered": 194,
+          "active": 1220,
+          "all": 5749,
+          "sections": 8,
+          "tiles": 9,
+          "glError": 0,
+          "js": 34.9,
+          "external": 37.2
+        },
+        {
+          "label": "rice-1",
+          "geometries": 300,
+          "textures": 194,
+          "shaders": 87,
+          "registered": 194,
+          "active": 1187,
+          "all": 3535,
+          "sections": 8,
+          "tiles": 6,
+          "glError": 0,
+          "js": 34.7,
+          "external": 34.6
+        },
+        {
+          "label": "junction-1",
+          "geometries": 285,
+          "textures": 195,
+          "shaders": 87,
+          "registered": 194,
+          "active": 1865,
+          "all": 6168,
+          "sections": 9,
+          "tiles": 6,
+          "glError": 0,
+          "js": 34.7,
+          "external": 35.1
+        },
+        {
+          "label": "back-1",
+          "geometries": 361,
+          "textures": 197,
+          "shaders": 87,
+          "registered": 196,
+          "active": 3032,
+          "all": 6399,
+          "sections": 8,
+          "tiles": 4,
+          "glError": 0,
+          "js": 35.4,
+          "external": 35.6
+        },
+        {
+          "label": "low-2",
+          "geometries": 270,
+          "textures": 169,
+          "shaders": 78,
+          "registered": 195,
+          "active": 2061,
+          "all": 9965,
+          "sections": 6,
+          "tiles": 4,
+          "glError": 0,
+          "js": 35.6,
+          "external": 34.8
+        },
+        {
+          "label": "town-2",
+          "geometries": 270,
+          "textures": 194,
+          "shaders": 87,
+          "registered": 195,
+          "active": 1467,
+          "all": 7768,
+          "sections": 8,
+          "tiles": 6,
+          "glError": 0,
+          "js": 35.1,
+          "external": 36.3
+        },
+        {
+          "label": "pass-2",
+          "geometries": 260,
+          "textures": 194,
+          "shaders": 87,
+          "registered": 194,
+          "active": 1486,
+          "all": 10408,
+          "sections": 8,
+          "tiles": 6,
+          "glError": 0,
+          "js": 34.7,
+          "external": 35.3
+        },
+        {
+          "label": "orchard-2",
+          "geometries": 294,
+          "textures": 194,
+          "shaders": 87,
+          "registered": 194,
+          "active": 2879,
+          "all": 10254,
+          "sections": 9,
+          "tiles": 4,
+          "glError": 0,
+          "js": 34.7,
+          "external": 34.1
+        },
+        {
+          "label": "greenhouses-2",
+          "geometries": 280,
+          "textures": 195,
+          "shaders": 87,
+          "registered": 194,
+          "active": 1220,
+          "all": 5749,
+          "sections": 8,
+          "tiles": 9,
+          "glError": 0,
+          "js": 35.1,
+          "external": 37.2
+        },
+        {
+          "label": "rice-2",
+          "geometries": 300,
+          "textures": 194,
+          "shaders": 87,
+          "registered": 194,
+          "active": 1187,
+          "all": 3535,
+          "sections": 8,
+          "tiles": 6,
+          "glError": 0,
+          "js": 34.8,
+          "external": 34.6
+        },
+        {
+          "label": "junction-2",
+          "geometries": 285,
+          "textures": 195,
+          "shaders": 87,
+          "registered": 194,
+          "active": 1865,
+          "all": 6168,
+          "sections": 9,
+          "tiles": 6,
+          "glError": 0,
+          "js": 34.8,
+          "external": 35.1
+        },
+        {
+          "label": "back-2",
+          "geometries": 361,
+          "textures": 197,
+          "shaders": 87,
+          "registered": 196,
+          "active": 3032,
+          "all": 6399,
+          "sections": 8,
+          "tiles": 4,
+          "glError": 0,
+          "js": 35.5,
+          "external": 35.6
+        },
+        {
+          "label": "low-3",
+          "geometries": 270,
+          "textures": 169,
+          "shaders": 78,
+          "registered": 195,
+          "active": 2061,
+          "all": 9965,
+          "sections": 6,
+          "tiles": 4,
+          "glError": 0,
+          "js": 35.6,
+          "external": 34.8
+        },
+        {
+          "label": "town-3",
+          "geometries": 270,
+          "textures": 194,
+          "shaders": 87,
+          "registered": 195,
+          "active": 1467,
+          "all": 7768,
+          "sections": 8,
+          "tiles": 6,
+          "glError": 0,
+          "js": 35.2,
+          "external": 36.3
+        },
+        {
+          "label": "pass-3",
+          "geometries": 260,
+          "textures": 194,
+          "shaders": 87,
+          "registered": 194,
+          "active": 1486,
+          "all": 10408,
+          "sections": 8,
+          "tiles": 6,
+          "glError": 0,
+          "js": 34.8,
+          "external": 35.3
+        },
+        {
+          "label": "orchard-3",
+          "geometries": 294,
+          "textures": 194,
+          "shaders": 87,
+          "registered": 194,
+          "active": 2879,
+          "all": 10254,
+          "sections": 9,
+          "tiles": 4,
+          "glError": 0,
+          "js": 34.8,
+          "external": 34.1
+        },
+        {
+          "label": "greenhouses-3",
+          "geometries": 280,
+          "textures": 195,
+          "shaders": 87,
+          "registered": 194,
+          "active": 1220,
+          "all": 5749,
+          "sections": 8,
+          "tiles": 9,
+          "glError": 0,
+          "js": 35.1,
+          "external": 37.2
+        },
+        {
+          "label": "rice-3",
+          "geometries": 300,
+          "textures": 194,
+          "shaders": 87,
+          "registered": 194,
+          "active": 1187,
+          "all": 3535,
+          "sections": 8,
+          "tiles": 6,
+          "glError": 0,
+          "js": 34.9,
+          "external": 34.6
+        },
+        {
+          "label": "junction-3",
+          "geometries": 285,
+          "textures": 195,
+          "shaders": 87,
+          "registered": 194,
+          "active": 1865,
+          "all": 6168,
+          "sections": 9,
+          "tiles": 6,
+          "glError": 0,
+          "js": 34.9,
+          "external": 35.1
+        },
+        {
+          "label": "back-3",
+          "geometries": 361,
+          "textures": 197,
+          "shaders": 87,
+          "registered": 196,
+          "active": 3032,
+          "all": 6399,
+          "sections": 8,
+          "tiles": 4,
+          "glError": 0,
+          "js": 35.6,
+          "external": 35.6
+        },
+        {
+          "label": "after 480 metres",
+          "geometries": 303,
+          "textures": 205,
+          "shaders": 88,
+          "registered": 197,
+          "active": 1816,
+          "all": 7942,
+          "sections": 8,
+          "tiles": 4,
+          "glError": 0,
+          "js": 37.3,
+          "external": 38.9
+        }
+      ],
+      "motion": {
+        "p50": 6.5,
+        "p95": 12.1,
+        "p99": 19.1,
+        "longest": [
+          {
+            "m": 24,
+            "ms": 32.1
+          },
+          {
+            "m": 280,
+            "ms": 28.4
+          },
+          {
+            "m": 69,
+            "ms": 26.4
+          },
+          {
+            "m": 88,
+            "ms": 24.1
+          },
+          {
+            "m": 152,
+            "ms": 24
+          },
+          {
+            "m": 73,
+            "ms": 22.8
+          },
+          {
+            "m": 74,
+            "ms": 19.3
+          },
+          {
+            "m": 216,
+            "ms": 19.1
+          },
+          {
+            "m": 70,
+            "ms": 18.8
+          },
+          {
+            "m": 72,
+            "ms": 18.5
+          }
+        ]
+      }
+    },
+    "tools/weather-profile.mjs": [
+      {
+        "device": "desktop",
+        "growth": {
+          "textures": 0,
+          "geometries": 0,
+          "programs": 0
+        },
+        "rows": [
+          {
+            "cycle": 0,
+            "condition": "fair",
+            "geometries": 195,
+            "textures": 137,
+            "programs": 60,
+            "particleCount": 0,
+            "active": 700,
+            "jsHeapMiB": 81.6,
+            "p95ms": 16.9
+          },
+          {
+            "cycle": 0,
+            "condition": "cloudy",
+            "geometries": 195,
+            "textures": 137,
+            "programs": 60,
+            "particleCount": 0,
+            "active": 700,
+            "jsHeapMiB": 81.3,
+            "p95ms": 16.9
+          },
+          {
+            "cycle": 0,
+            "condition": "rain",
+            "geometries": 196,
+            "textures": 138,
+            "programs": 60,
+            "particleCount": 5823,
+            "active": 700,
+            "jsHeapMiB": 81.9,
+            "p95ms": 16.8
+          },
+          {
+            "cycle": 0,
+            "condition": "mist",
+            "geometries": 196,
+            "textures": 137,
+            "programs": 60,
+            "particleCount": 0,
+            "active": 700,
+            "jsHeapMiB": 81,
+            "p95ms": 17
+          },
+          {
+            "cycle": 0,
+            "condition": "snow",
+            "geometries": 196,
+            "textures": 137,
+            "programs": 60,
+            "particleCount": 5823,
+            "active": 700,
+            "jsHeapMiB": 81,
+            "p95ms": 16.9
+          },
+          {
+            "cycle": 0,
+            "condition": "fair",
+            "geometries": 196,
+            "textures": 137,
+            "programs": 60,
+            "particleCount": 0,
+            "active": 700,
+            "jsHeapMiB": 81.1,
+            "p95ms": 17
+          },
+          {
+            "cycle": 1,
+            "condition": "fair",
+            "geometries": 196,
+            "textures": 137,
+            "programs": 60,
+            "particleCount": 0,
+            "active": 700,
+            "jsHeapMiB": 81.2,
+            "p95ms": 16.9
+          },
+          {
+            "cycle": 1,
+            "condition": "cloudy",
+            "geometries": 196,
+            "textures": 137,
+            "programs": 60,
+            "particleCount": 0,
+            "active": 700,
+            "jsHeapMiB": 81.1,
+            "p95ms": 17
+          },
+          {
+            "cycle": 1,
+            "condition": "rain",
+            "geometries": 196,
+            "textures": 138,
+            "programs": 60,
+            "particleCount": 5823,
+            "active": 700,
+            "jsHeapMiB": 81.4,
+            "p95ms": 16.9
+          },
+          {
+            "cycle": 1,
+            "condition": "mist",
+            "geometries": 196,
+            "textures": 137,
+            "programs": 60,
+            "particleCount": 0,
+            "active": 700,
+            "jsHeapMiB": 81.2,
+            "p95ms": 17
+          },
+          {
+            "cycle": 1,
+            "condition": "snow",
+            "geometries": 196,
+            "textures": 137,
+            "programs": 60,
+            "particleCount": 5823,
+            "active": 700,
+            "jsHeapMiB": 81.2,
+            "p95ms": 16.9
+          },
+          {
+            "cycle": 1,
+            "condition": "fair",
+            "geometries": 196,
+            "textures": 137,
+            "programs": 60,
+            "particleCount": 0,
+            "active": 700,
+            "jsHeapMiB": 81.2,
+            "p95ms": 17
+          },
+          {
+            "cycle": 2,
+            "condition": "fair",
+            "geometries": 196,
+            "textures": 137,
+            "programs": 60,
+            "particleCount": 0,
+            "active": 700,
+            "jsHeapMiB": 81.2,
+            "p95ms": 16.9
+          },
+          {
+            "cycle": 2,
+            "condition": "cloudy",
+            "geometries": 196,
+            "textures": 137,
+            "programs": 60,
+            "particleCount": 0,
+            "active": 700,
+            "jsHeapMiB": 81.2,
+            "p95ms": 16.8
+          },
+          {
+            "cycle": 2,
+            "condition": "rain",
+            "geometries": 196,
+            "textures": 138,
+            "programs": 60,
+            "particleCount": 5823,
+            "active": 700,
+            "jsHeapMiB": 81.5,
+            "p95ms": 16.9
+          },
+          {
+            "cycle": 2,
+            "condition": "mist",
+            "geometries": 196,
+            "textures": 137,
+            "programs": 60,
+            "particleCount": 0,
+            "active": 700,
+            "jsHeapMiB": 81.5,
+            "p95ms": 16.9
+          },
+          {
+            "cycle": 2,
+            "condition": "snow",
+            "geometries": 196,
+            "textures": 137,
+            "programs": 60,
+            "particleCount": 5823,
+            "active": 700,
+            "jsHeapMiB": 81.8,
+            "p95ms": 16.9
+          },
+          {
+            "cycle": 2,
+            "condition": "fair",
+            "geometries": 196,
+            "textures": 137,
+            "programs": 60,
+            "particleCount": 0,
+            "active": 700,
+            "jsHeapMiB": 81.8,
+            "p95ms": 16.9
+          }
+        ]
+      },
+      {
+        "device": "touch",
+        "growth": {
+          "textures": 0,
+          "geometries": 0,
+          "programs": 0
+        },
+        "rows": [
+          {
+            "cycle": 0,
+            "condition": "fair",
+            "geometries": 136,
+            "textures": 99,
+            "programs": 49,
+            "particleCount": 0,
+            "active": 296,
+            "jsHeapMiB": 63.8,
+            "p95ms": 16.8
+          },
+          {
+            "cycle": 0,
+            "condition": "cloudy",
+            "geometries": 136,
+            "textures": 99,
+            "programs": 49,
+            "particleCount": 0,
+            "active": 296,
+            "jsHeapMiB": 63.4,
+            "p95ms": 17
+          },
+          {
+            "cycle": 0,
+            "condition": "rain",
+            "geometries": 137,
+            "textures": 100,
+            "programs": 49,
+            "particleCount": 2110,
+            "active": 296,
+            "jsHeapMiB": 64,
+            "p95ms": 16.9
+          },
+          {
+            "cycle": 0,
+            "condition": "mist",
+            "geometries": 137,
+            "textures": 100,
+            "programs": 49,
+            "particleCount": 0,
+            "active": 296,
+            "jsHeapMiB": 63.9,
+            "p95ms": 17
+          },
+          {
+            "cycle": 0,
+            "condition": "snow",
+            "geometries": 137,
+            "textures": 100,
+            "programs": 49,
+            "particleCount": 2110,
+            "active": 296,
+            "jsHeapMiB": 63.6,
+            "p95ms": 17
+          },
+          {
+            "cycle": 0,
+            "condition": "fair",
+            "geometries": 137,
+            "textures": 100,
+            "programs": 49,
+            "particleCount": 0,
+            "active": 296,
+            "jsHeapMiB": 63.7,
+            "p95ms": 16.9
+          },
+          {
+            "cycle": 1,
+            "condition": "fair",
+            "geometries": 137,
+            "textures": 100,
+            "programs": 49,
+            "particleCount": 0,
+            "active": 296,
+            "jsHeapMiB": 63.7,
+            "p95ms": 17
+          },
+          {
+            "cycle": 1,
+            "condition": "cloudy",
+            "geometries": 137,
+            "textures": 100,
+            "programs": 49,
+            "particleCount": 0,
+            "active": 296,
+            "jsHeapMiB": 63.8,
+            "p95ms": 16.9
+          },
+          {
+            "cycle": 1,
+            "condition": "rain",
+            "geometries": 137,
+            "textures": 100,
+            "programs": 49,
+            "particleCount": 2110,
+            "active": 296,
+            "jsHeapMiB": 63.8,
+            "p95ms": 16.9
+          },
+          {
+            "cycle": 1,
+            "condition": "mist",
+            "geometries": 137,
+            "textures": 100,
+            "programs": 49,
+            "particleCount": 0,
+            "active": 296,
+            "jsHeapMiB": 63.8,
+            "p95ms": 17
+          },
+          {
+            "cycle": 1,
+            "condition": "snow",
+            "geometries": 137,
+            "textures": 100,
+            "programs": 49,
+            "particleCount": 2110,
+            "active": 296,
+            "jsHeapMiB": 63.8,
+            "p95ms": 16.9
+          },
+          {
+            "cycle": 1,
+            "condition": "fair",
+            "geometries": 137,
+            "textures": 100,
+            "programs": 49,
+            "particleCount": 0,
+            "active": 296,
+            "jsHeapMiB": 63.9,
+            "p95ms": 16.9
+          },
+          {
+            "cycle": 2,
+            "condition": "fair",
+            "geometries": 137,
+            "textures": 100,
+            "programs": 49,
+            "particleCount": 0,
+            "active": 296,
+            "jsHeapMiB": 63.9,
+            "p95ms": 16.9
+          },
+          {
+            "cycle": 2,
+            "condition": "cloudy",
+            "geometries": 137,
+            "textures": 100,
+            "programs": 49,
+            "particleCount": 0,
+            "active": 296,
+            "jsHeapMiB": 63.9,
+            "p95ms": 17
+          },
+          {
+            "cycle": 2,
+            "condition": "rain",
+            "geometries": 137,
+            "textures": 100,
+            "programs": 49,
+            "particleCount": 2110,
+            "active": 296,
+            "jsHeapMiB": 63.9,
+            "p95ms": 16.9
+          },
+          {
+            "cycle": 2,
+            "condition": "mist",
+            "geometries": 137,
+            "textures": 100,
+            "programs": 49,
+            "particleCount": 0,
+            "active": 296,
+            "jsHeapMiB": 63.9,
+            "p95ms": 16.9
+          },
+          {
+            "cycle": 2,
+            "condition": "snow",
+            "geometries": 137,
+            "textures": 100,
+            "programs": 49,
+            "particleCount": 2110,
+            "active": 296,
+            "jsHeapMiB": 64.1,
+            "p95ms": 16.8
+          },
+          {
+            "cycle": 2,
+            "condition": "fair",
+            "geometries": 137,
+            "textures": 100,
+            "programs": 49,
+            "particleCount": 0,
+            "active": 296,
+            "jsHeapMiB": 64.5,
+            "p95ms": 16.8
+          }
+        ]
+      }
+    ],
+    "tools/stream.mjs replay 9914": [
+      {
+        "start": 9914,
+        "length": 648,
+        "step": 0.62,
+        "frames": 1045,
+        "events": [
+          {
+            "m": 10046.06,
+            "ready": true,
+            "ms": 18
+          },
+          {
+            "m": 10178.12,
+            "ready": true,
+            "ms": 11.800000011920929
+          },
+          {
+            "m": 10310.18,
+            "ready": true,
+            "ms": 15.300000011920929
+          },
+          {
+            "m": 10442.24,
+            "ready": true,
+            "ms": 10.299999952316284
+          }
+        ],
+        "waits": 0,
+        "cpu": {
+          "median": 5.5,
+          "p95": 9.6,
+          "p99": 11.7,
+          "max": 23.7,
+          "over25": 0,
+          "over50": 0
+        },
+        "frame": {
+          "median": 16.7,
+          "p95": 16.9,
+          "p99": 17,
+          "max": 17.1,
+          "over25": 0,
+          "over50": 0
+        },
+        "costliest": [
+          {
+            "m": 10388.3,
+            "kind": "draw",
+            "cpu": 23.7,
+            "frame": 16.7
+          },
+          {
+            "m": 10049.8,
+            "kind": "draw",
+            "cpu": 23.3,
+            "frame": 16.6
+          },
+          {
+            "m": 10072.1,
+            "kind": "near",
+            "cpu": 18.9,
+            "frame": 16.7
+          },
+          {
+            "m": 10046.1,
+            "kind": "landscape",
+            "cpu": 18,
+            "frame": 16.6
+          },
+          {
+            "m": 10060.3,
+            "kind": "draw",
+            "cpu": 15.7,
+            "frame": 16.7
+          },
+          {
+            "m": 10310.2,
+            "kind": "landscape",
+            "cpu": 15.3,
+            "frame": 16.6
+          },
+          {
+            "m": 10245.1,
+            "kind": "preparing",
+            "cpu": 14.5,
+            "frame": 16.8
+          },
+          {
+            "m": 10126.7,
+            "kind": "draw",
+            "cpu": 13.4,
+            "frame": 16.5
+          }
+        ],
+        "slowest": [
+          {
+            "m": 9981,
+            "kind": "preparing",
+            "cpu": 11.2,
+            "frame": 17.1
+          },
+          {
+            "m": 10086.4,
+            "kind": "draw",
+            "cpu": 5.5,
+            "frame": 17.1
+          },
+          {
+            "m": 10106.2,
+            "kind": "preparing",
+            "cpu": 7.2,
+            "frame": 17.1
+          },
+          {
+            "m": 10147.1,
+            "kind": "draw",
+            "cpu": 3.3,
+            "frame": 17.1
+          },
+          {
+            "m": 10184.3,
+            "kind": "draw",
+            "cpu": 3.9,
+            "frame": 17.1
+          },
+          {
+            "m": 10221.5,
+            "kind": "draw",
+            "cpu": 4.4,
+            "frame": 17.1
+          },
+          {
+            "m": 10286,
+            "kind": "far",
+            "cpu": 8.3,
+            "frame": 17.1
+          },
+          {
+            "m": 10295.9,
+            "kind": "draw",
+            "cpu": 5.4,
+            "frame": 17.1
+          }
+        ],
+        "chunks": 8,
+        "tiles": 6,
+        "device": "desktop",
+        "jsMiB": 35.06,
+        "backingMiB": 46.37
+      },
+      {
+        "start": 9914,
+        "length": 648,
+        "step": 0.62,
+        "frames": 1045,
+        "events": [
+          {
+            "m": 10046.06,
+            "ready": true,
+            "ms": 9.300000011920929
+          },
+          {
+            "m": 10178.12,
+            "ready": true,
+            "ms": 8.800000011920929
+          },
+          {
+            "m": 10310.18,
+            "ready": true,
+            "ms": 10.300000011920929
+          },
+          {
+            "m": 10442.24,
+            "ready": true,
+            "ms": 11.300000011920929
+          }
+        ],
+        "waits": 0,
+        "cpu": {
+          "median": 5,
+          "p95": 8.4,
+          "p99": 9.8,
+          "max": 16.2,
+          "over25": 0,
+          "over50": 0
+        },
+        "frame": {
+          "median": 16.7,
+          "p95": 16.8,
+          "p99": 16.9,
+          "max": 17.1,
+          "over25": 0,
+          "over50": 0
+        },
+        "costliest": [
+          {
+            "m": 10520.4,
+            "kind": "near",
+            "cpu": 16.2,
+            "frame": 16.7
+          },
+          {
+            "m": 10377.1,
+            "kind": "preparing",
+            "cpu": 11.6,
+            "frame": 16.7
+          },
+          {
+            "m": 10442.2,
+            "kind": "landscape",
+            "cpu": 11.3,
+            "frame": 16.8
+          },
+          {
+            "m": 10420.5,
+            "kind": "draw",
+            "cpu": 11.2,
+            "frame": 16.5
+          },
+          {
+            "m": 10113,
+            "kind": "preparing",
+            "cpu": 11.1,
+            "frame": 16.7
+          },
+          {
+            "m": 10374.7,
+            "kind": "preparing",
+            "cpu": 11.1,
+            "frame": 16.7
+          },
+          {
+            "m": 9980.3,
+            "kind": "preparing",
+            "cpu": 10.6,
+            "frame": 16.7
+          },
+          {
+            "m": 9984.1,
+            "kind": "end",
+            "cpu": 10.5,
+            "frame": 16.6
+          }
+        ],
+        "slowest": [
+          {
+            "m": 10169.4,
+            "kind": "draw",
+            "cpu": 3.2,
+            "frame": 17.1
+          },
+          {
+            "m": 10020.6,
+            "kind": "draw",
+            "cpu": 3.8,
+            "frame": 16.9
+          },
+          {
+            "m": 10104.3,
+            "kind": "preparing",
+            "cpu": 7.1,
+            "frame": 16.9
+          },
+          {
+            "m": 10174.4,
+            "kind": "draw",
+            "cpu": 3.5,
+            "frame": 16.9
+          },
+          {
+            "m": 10251.3,
+            "kind": "draw",
+            "cpu": 6.1,
+            "frame": 16.9
+          },
+          {
+            "m": 10258.7,
+            "kind": "draw",
+            "cpu": 3.4,
+            "frame": 16.9
+          },
+          {
+            "m": 10325.7,
+            "kind": "draw",
+            "cpu": 4,
+            "frame": 16.9
+          },
+          {
+            "m": 10342.4,
+            "kind": "draw",
+            "cpu": 4.8,
+            "frame": 16.9
+          }
+        ],
+        "chunks": 8,
+        "tiles": 6,
+        "device": "desktop",
+        "jsMiB": 35.52,
+        "backingMiB": 46.37
+      },
+      {
+        "start": 9914,
+        "length": 648,
+        "step": 0.62,
+        "frames": 1045,
+        "events": [
+          {
+            "m": 10046.06,
+            "ready": true,
+            "ms": 9.5
+          },
+          {
+            "m": 10178.12,
+            "ready": true,
+            "ms": 6.399999976158142
+          },
+          {
+            "m": 10310.18,
+            "ready": true,
+            "ms": 12.899999976158142
+          },
+          {
+            "m": 10442.24,
+            "ready": true,
+            "ms": 6.300000011920929
+          }
+        ],
+        "waits": 0,
+        "cpu": {
+          "median": 3.2,
+          "p95": 6.2,
+          "p99": 8.6,
+          "max": 12.9,
+          "over25": 0,
+          "over50": 0
+        },
+        "frame": {
+          "median": 16.7,
+          "p95": 17,
+          "p99": 17.1,
+          "max": 17.2,
+          "over25": 0,
+          "over50": 0
+        },
+        "costliest": [
+          {
+            "m": 10310.2,
+            "kind": "landscape",
+            "cpu": 12.9,
+            "frame": 16.6
+          },
+          {
+            "m": 9944.4,
+            "kind": "near",
+            "cpu": 11.6,
+            "frame": 16.6
+          },
+          {
+            "m": 10104.3,
+            "kind": "preparing",
+            "cpu": 11.5,
+            "frame": 16.2
+          },
+          {
+            "m": 10112.4,
+            "kind": "end",
+            "cpu": 11,
+            "frame": 16.7
+          },
+          {
+            "m": 10375.9,
+            "kind": "preparing",
+            "cpu": 10.8,
+            "frame": 16.7
+          },
+          {
+            "m": 10513.5,
+            "kind": "preparing",
+            "cpu": 9.8,
+            "frame": 16.6
+          },
+          {
+            "m": 10509.8,
+            "kind": "preparing",
+            "cpu": 9.6,
+            "frame": 16.6
+          },
+          {
+            "m": 10046.1,
+            "kind": "landscape",
+            "cpu": 9.5,
+            "frame": 16.6
+          }
+        ],
+        "slowest": [
+          {
+            "m": 10444.1,
+            "kind": "draw",
+            "cpu": 2.5,
+            "frame": 17.2
+          },
+          {
+            "m": 10003.9,
+            "kind": "draw",
+            "cpu": 3.9,
+            "frame": 17.1
+          },
+          {
+            "m": 10103.7,
+            "kind": "draw",
+            "cpu": 3,
+            "frame": 17.1
+          },
+          {
+            "m": 10154.6,
+            "kind": "draw",
+            "cpu": 2.8,
+            "frame": 17.1
+          },
+          {
+            "m": 10234.5,
+            "kind": "draw",
+            "cpu": 2.1,
+            "frame": 17.1
+          },
+          {
+            "m": 10246.3,
+            "kind": "preparing",
+            "cpu": 5.9,
+            "frame": 17.1
+          },
+          {
+            "m": 10256.2,
+            "kind": "draw",
+            "cpu": 2.6,
+            "frame": 17.1
+          },
+          {
+            "m": 10346.1,
+            "kind": "draw",
+            "cpu": 2.9,
+            "frame": 17.1
+          }
+        ],
+        "chunks": 6,
+        "tiles": 6,
+        "device": "touch",
+        "jsMiB": 32.61,
+        "backingMiB": 36.06
+      },
+      {
+        "start": 9914,
+        "length": 648,
+        "step": 0.62,
+        "frames": 1045,
+        "events": [
+          {
+            "m": 10046.06,
+            "ready": true,
+            "ms": 6.300000011920929
+          },
+          {
+            "m": 10178.12,
+            "ready": true,
+            "ms": 8
+          },
+          {
+            "m": 10310.18,
+            "ready": true,
+            "ms": 6.099999964237213
+          },
+          {
+            "m": 10442.24,
+            "ready": true,
+            "ms": 5.800000011920929
+          }
+        ],
+        "waits": 0,
+        "cpu": {
+          "median": 3.2,
+          "p95": 6.3,
+          "p99": 8.5,
+          "max": 10.1,
+          "over25": 0,
+          "over50": 0
+        },
+        "frame": {
+          "median": 16.7,
+          "p95": 16.9,
+          "p99": 17,
+          "max": 17.1,
+          "over25": 0,
+          "over50": 0
+        },
+        "costliest": [
+          {
+            "m": 10113,
+            "kind": "preparing",
+            "cpu": 10.1,
+            "frame": 16.6
+          },
+          {
+            "m": 10511.1,
+            "kind": "preparing",
+            "cpu": 9.9,
+            "frame": 16.6
+          },
+          {
+            "m": 10456.5,
+            "kind": "near",
+            "cpu": 9.8,
+            "frame": 16.7
+          },
+          {
+            "m": 10117.4,
+            "kind": "preparing",
+            "cpu": 9.1,
+            "frame": 16.6
+          },
+          {
+            "m": 10501.1,
+            "kind": "preparing",
+            "cpu": 9,
+            "frame": 16.7
+          },
+          {
+            "m": 9981.6,
+            "kind": "preparing",
+            "cpu": 8.7,
+            "frame": 16.7
+          },
+          {
+            "m": 10243.8,
+            "kind": "preparing",
+            "cpu": 8.7,
+            "frame": 16.7
+          },
+          {
+            "m": 10501.8,
+            "kind": "preparing",
+            "cpu": 8.7,
+            "frame": 16.7
+          }
+        ],
+        "slowest": [
+          {
+            "m": 9928.3,
+            "kind": "draw",
+            "cpu": 2.5,
+            "frame": 17.1
+          },
+          {
+            "m": 10031.8,
+            "kind": "draw",
+            "cpu": 4.2,
+            "frame": 17.1
+          },
+          {
+            "m": 10155.2,
+            "kind": "draw",
+            "cpu": 3.1,
+            "frame": 17.1
+          },
+          {
+            "m": 10178.7,
+            "kind": "draw",
+            "cpu": 2.8,
+            "frame": 17.1
+          },
+          {
+            "m": 10204.2,
+            "kind": "draw",
+            "cpu": 3.5,
+            "frame": 17.1
+          },
+          {
+            "m": 10407.5,
+            "kind": "draw",
+            "cpu": 2.5,
+            "frame": 17.1
+          },
+          {
+            "m": 9916.5,
+            "kind": "draw",
+            "cpu": 2.7,
+            "frame": 17
+          },
+          {
+            "m": 9930.1,
+            "kind": "draw",
+            "cpu": 2.6,
+            "frame": 17
+          }
+        ],
+        "chunks": 6,
+        "tiles": 6,
+        "device": "touch",
+        "jsMiB": 32.88,
+        "backingMiB": 36.06
+      }
+    ]
+  }
+}
