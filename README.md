@@ -50,6 +50,12 @@ WebGL 2와 하드웨어 가속이 켜진 브라우저에서 여세요. `?offline
 
 빌드한 웹 버전을 한 파일로 보관하려면 `python tools/web_archive.py`를 사용하세요. 프로젝트 루트의 `real-tour-web.zip`에 사이트, [실행 안내](docs/START.txt), 인증센터·거점 미리보기 52장, 인물 비교 화면, 구간별 속도 그래프, 거리 검증표와 성능 기록을 담습니다. 웹 서버의 주소 또는 포트를 바꾸면 이전 주소에서 저장한 진행 기록은 자동으로 옮겨지지 않습니다.
 
+### GitHub에서 Vercel로 배포하기
+
+[공개 저장소](https://github.com/hongwoogi/real-tour-korea)의 `main`에 푸시하거나 변경 사항을 병합하면 Vercel이 [운영 사이트](https://real-tour-korea.vercel.app)를 갱신합니다. 다른 브랜치에서는 미리보기로 먼저 확인할 수 있습니다. Vercel 프로젝트의 **Deployments** 탭에서 커밋과 빌드 로그를 대조할 수 있습니다.
+
+[배포 설정](vercel.json)에 따라 `npm ci`로 의존성을 설치하고 [빌드 스크립트](tools/vercel-build.sh)를 실행합니다. Rust 1.92.0으로 이동 엔진을 테스트하고 WebAssembly를 다시 만든 뒤 Vite가 생성한 `dist/`만 배포합니다. 빌드에 실패하면 기존 운영 버전이 유지됩니다. 로컬에서는 저장소에 포함된 WebAssembly로 바로 실행할 수 있으며 Rust를 수정한 경우 `npm run wasm`으로 로컬 실행 파일을 갱신하세요.
+
 ## 인증센터 3D 둘러보기
 
 [전경 26곳 한눈에 보기](https://real-tour-korea.vercel.app/stamps.html#scenes) · [안내 화면 이미지](docs/center-landmarks.jpg) · [아라타워](https://real-tour-korea.vercel.app/?center=1&angle=landmark) · [옛 능내역](https://real-tour-korea.vercel.app/?center=6&angle=landmark) · [옛 불정역](https://real-tour-korea.vercel.app/?center=15&angle=landmark) · [낙단보](https://real-tour-korea.vercel.app/?center=18&angle=landmark) · [촬영 자료와 재현 범위](https://real-tour-korea.vercel.app/sources.html#center-models)
