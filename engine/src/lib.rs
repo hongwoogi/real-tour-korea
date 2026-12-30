@@ -300,7 +300,8 @@ pub extern "C" fn park() {
 pub extern "C" fn brake(pressed: i32) {
     edit(|r| r.brake(pressed != 0))
 }
-#[no_mangle]
+// Keep the JS export without shadowing the native test runner's POSIX read().
+#[cfg_attr(target_arch = "wasm32", no_mangle)]
 pub extern "C" fn read(field: i32) -> f64 {
     edit(|r| match field {
         0 => r.distance,
