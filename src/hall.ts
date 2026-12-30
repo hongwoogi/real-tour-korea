@@ -73,8 +73,9 @@ function rowHtml(row: Row) {
   </li>`
 }
 
-export function mountHall(root: HTMLElement, trip: Trip, openBook: () => void) {
+export function mountHall(root: HTMLElement, trip: Trip, openBook: (stamp?: number) => void) {
   const count = trip.collected
+  const remaining = count === 25 ? trip.route.catalog.find((stop) => !trip.dateFor(stop)) : undefined
   const current = trip.mainKey
   const { short, reverse } = trip.options
   const query = <T extends HTMLElement = HTMLElement>(selector: string) => root.querySelector<T>(selector)!
@@ -145,7 +146,15 @@ export function mountHall(root: HTMLElement, trip: Trip, openBook: () => void) {
   }
   function showPersonal() {
     if (!isComplete) {
-      personal.innerHTML = `<p>${icon(Flag)}${count === 25 ? '도장 한 개만 더 모으면 등록할 수 있어요.' : '뚝섬을 포함해 도장 26개를 모으면 등록할 수 있어요.'}</p>`
+      const hint =
+        count === 25
+          ? '도장 한 개만 더 모으면 등록할 수 있어요.'
+          : '뚝섬을 포함해 도장 26개를 모으면 등록할 수 있어요.'
+      personal.innerHTML =
+        `<p>${icon(Flag)}${hint}</p>` +
+        (remaining
+          ? `<button id="hallMissing">${escape(remaining.name)} 스탬프 안내 ${icon(ChevronRight)}</button>`
+          : '')
       return
     }
     if (!result) {
@@ -153,11 +162,12 @@ export function mountHall(root: HTMLElement, trip: Trip, openBook: () => void) {
       return
     }
     const onBoard = board() === boardOf(current, result.group)
-    const hasBetter = onBoard && list?.mine && list.mine.seconds <= result.seconds
+    const best = onBoard ? list?.mine : null
+    const hasBetter = best && best.seconds <= result.seconds
     const button = !onBoard
       ? '내 기록 보기'
       : hasBetter
-        ? list!.mine!.seconds < result.seconds
+        ? best.seconds < result.seconds
           ? '최고 기록 유지'
           : '등록 완료'
         : list?.mine
@@ -314,7 +324,8 @@ export function mountHall(root: HTMLElement, trip: Trip, openBook: () => void) {
     }
     switch (button.id) {
       case 'hallBook':
-        openBook()
+      case 'hallMissing':
+        openBook(remaining?.stamp)
         break
       case 'hallRetry':
       case 'hallRefresh':

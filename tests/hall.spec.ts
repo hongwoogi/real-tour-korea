@@ -58,13 +58,16 @@ test('25칸 종주 인증만 받은 사람은 순위와 수첩만 열 수 있고
   await expect(page.locator('#hallTotal')).toHaveText('0명')
   await expect(page.locator('.hf-count')).toContainText('25')
   await expect(page.locator('#hallPersonal')).toContainText('한 개만')
+  await expect(page.locator('#hallMissing')).toContainText('뚝섬')
   await expect(page.locator('#hallRegister')).toHaveCount(0)
   await page.locator('#hallLength').selectOption('summary')
   await page.locator('#hallDirection').selectOption('.reverse')
   await page.locator('[data-group="boost"]').click()
   await expect(page.locator('#hallDescription')).toContainText('부스터')
   await expect(page.locator('#hallTotal')).toHaveText('0명')
-  await page.locator('#hallBook').click()
+  await page.locator('#hallMissing').click()
+  await expect(page.locator('#centerGuide')).toHaveAttribute('open', '')
+  await expect(page.locator('#chooseCenter option:checked')).toContainText('뚝섬')
   await expect(page.locator('#mission')).toContainText('25 / 25')
   await expect(page.locator('#collection')).toHaveAttribute('value', '25')
   await expect(page.locator('[data-hall]')).toHaveCount(0)
@@ -202,7 +205,14 @@ test('요약 역방향에서 부스터 미획득, 재방문, 뚝섬을 거친 �
     return !state.pending?.length
   })
   expect(errors).toEqual([])
-  await open(page, 'ttukseom')
+  await page.locator('#book').click()
+  await page.locator('#northLink').click()
+  await page.locator('#visitCenter').click()
+  await page.waitForURL((url) => url.searchParams.has('ttukseom'))
+  await page.waitForFunction(
+    () => window.trip?.route.excursion && document.querySelector<HTMLElement>('#loading')?.hidden,
+  )
+  expect(new URL(page.url()).searchParams.has('offline')).toBe(false)
   await page.evaluate(() => {
     const t = window.trip
     t.mode(false, true)
@@ -217,6 +227,11 @@ test('요약 역방향에서 부스터 미획득, 재방문, 뚝섬을 거친 �
   await expect(page.locator('.hf-row.own')).toContainText('혼합 · 자동')
   await page.locator('[data-group="normal"]').click()
   await expect(page.locator('#hallTotal')).toHaveText('0명')
+  await open(page, 'offline&hall')
+  await expect(page.locator('[data-group="boost"]')).toHaveAttribute('aria-pressed', 'true')
+  await expect(page.locator('#hallMine')).toContainText('두바퀴')
+  await expect(page.locator('#hallRegister')).toBeDisabled()
+  expect(calls.filter((x) => x === 'start')).toHaveLength(2)
   expect(errors).toEqual([])
 })
 

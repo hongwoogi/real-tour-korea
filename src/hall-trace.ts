@@ -149,8 +149,17 @@ class Trace {
   }
 }
 
+function offline() {
+  return new URLSearchParams(location.search).has('offline')
+}
+
 export function rideTrace(leg: string, fresh = false) {
-  if (new URLSearchParams(location.search).has('offline')) return
+  if (offline()) {
+    // Called only on the first actual movement. An offline revisit can change
+    // a receipt without changing the original time or odometer.
+    resetTrace(leg)
+    return
+  }
   const current = active.get(leg)
   if (current && !fresh) return current
   let s = stored(leg)
@@ -165,6 +174,16 @@ export function rideTrace(leg: string, fresh = false) {
   if (fresh) trace.persist()
   if (!s.ticket || s.pending.length) void trace.flush()
   return trace
+}
+
+export async function finishReceipt(leg: string, counters: { ms: number; dm: number }) {
+  // Reading a finished passport via an offline URL doesn't erase proof
+  // obtained online or move an already registered ride to the saved board.
+  const trace = offline() ? undefined : rideTrace(leg)
+  if (trace) await trace.flush()
+  const s = trace?.state ?? stored(leg)
+  if (!s?.ticket || s.failed || s.pending.length || s.dm !== counters.dm || s.ms !== counters.ms) return
+  return { run: s.run, ticket: s.ticket, boost: s.boost }
 }
 
 export function resetTrace(leg: string) {

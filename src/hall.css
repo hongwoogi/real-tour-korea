@@ -138,6 +138,16 @@
 #hallPersonal p svg {
   color: var(--hf-green);
 }
+#hallMissing {
+  color: var(--hf-green);
+  font-size: 14px;
+  font-weight: 750;
+  margin: 2px 0 -8px 24px;
+  min-height: 36px;
+  gap: 3px;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
 .hf-ready {
   margin: 10px 0 0;
   padding: 13px 17px;

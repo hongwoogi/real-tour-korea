@@ -499,7 +499,7 @@ export function attachUI(t: Trip, w: World, spot?: ScenicView) {
     dialog('명예의 전당', '<div class="hall"><p role="status">완주 기록을 불러오는 중…</p></div>', 'Trophy')
     const body = $('.hall')
     void import('./hall').then(({ mountHall }) => {
-      if (body.isConnected && modal.open) mountHall(body, t, () => passport())
+      if (body.isConnected && modal.open) mountHall(body, t, passport)
     }).catch(() => {
       body.innerHTML = '<p role="alert">명예의 전당을 열지 못했어요.</p><button data-hall>다시 시도</button>'
     })
@@ -551,7 +551,8 @@ export function attachUI(t: Trip, w: World, spot?: ScenicView) {
     for (const param of ['spot', 'tour', 'passport', 'ttukseom']) url.searchParams.delete(param)
     if (excursion) url.searchParams.set('passport', '4')
     else url.searchParams.set('ttukseom', '1')
-    if (!o.online) url.searchParams.set('offline', '')
+    // The building-layer choice is already saved. Keep an explicit offline
+    // URL, but don't disable checkpoint receipts when only buildings are off.
     location.replace(url)
   }
   function northInfo() {

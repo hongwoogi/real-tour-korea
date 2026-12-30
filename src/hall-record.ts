@@ -1,4 +1,4 @@
-import { northSuffix, rideTrace } from './hall-trace'
+import { northSuffix, finishReceipt } from './hall-trace'
 
 export type Group = 'normal' | 'boost' | 'saved'
 type Leg = {
@@ -50,18 +50,12 @@ export async function personalResult(course: string, count: number): Promise<Res
   const main = completed(course, 25)
   const north = completed(course + northSuffix, 1)
   if (!main || !north) return
-  const a = rideTrace(course)
-  const b = rideTrace(course + northSuffix)
+  const [a, b] = await Promise.all([finishReceipt(course, main), finishReceipt(course + northSuffix, north)])
   let group: Group = 'saved'
-  if (a && b && a.state.run === b.state.run) {
-    await Promise.all([a.flush(), b.flush()])
-    const valid = (s: typeof a.state, leg: Leg) =>
-      !s.failed && s.ticket && s.pending.length === 0 && leg.dm === s.dm && leg.ms === s.ms
-    if (valid(a.state, main) && valid(b.state, north)) {
-      main.ticket = a.state.ticket
-      north.ticket = b.state.ticket
-      group = a.state.boost || b.state.boost ? 'boost' : 'normal'
-    }
+  if (a && b && a.run === b.run) {
+    main.ticket = a.ticket
+    north.ticket = b.ticket
+    group = a.boost || b.boost ? 'boost' : 'normal'
   }
   return {
     course,
