@@ -20,4 +20,5 @@ rustup toolchain install "$toolchain" --profile minimal --target wasm32-unknown-
 export RUSTUP_TOOLCHAIN="$toolchain"
 cargo test --locked --manifest-path engine/Cargo.toml
 npm run wasm
+npm run test:hall
 npm run build
