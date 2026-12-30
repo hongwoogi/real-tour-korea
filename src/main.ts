@@ -3,6 +3,7 @@ import './controls.css'
 import './radio.css'
 import './boost.css'
 import './direction.css'
+import './hall-entry.css'
 import { compact } from './budget'
 import { Route } from './route'
 import { prepareHighEffects } from './light'
@@ -110,7 +111,12 @@ async function start() {
   draw(0)
   progress.value = 100
   loading.hidden = true
-  if (!selected && !north && params.has('passport')) {
+  if (!selected && params.has('hall')) {
+    ui.hall()
+    const url = new URL(location.href)
+    url.searchParams.delete('hall')
+    history.replaceState(history.state, '', url)
+  } else if (!selected && !north && params.has('passport')) {
     ui.passport(Number(params.get('passport')), params.get('passport') === 'art')
     const url = new URL(location.href)
     url.searchParams.delete('passport')

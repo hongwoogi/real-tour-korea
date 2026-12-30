@@ -2,6 +2,7 @@ import { conditions, conditionsKo, type Condition } from './weather'
 import {
   createElement,
   Route as RouteIcon,
+  Trophy,
   Stamp,
   MoveRight,
   ChevronDown,
@@ -59,6 +60,7 @@ import { RideAudio } from './ride-audio'
 import { footSurfaces, walkingGround } from './ride-mix'
 
 const icons = {
+  Trophy,
   Route: RouteIcon,
   Stamp,
   MoveRight,
@@ -486,7 +488,24 @@ export function attachUI(t: Trip, w: World, spot?: ScenicView) {
     if (!modal.open) modal.showModal()
     modal.scrollTop = 0
   }
+  function hallEntry() {
+    if (t.collected !== 26) return ''
+    return '<button class="hall-entry" data-hall>' + icon('Trophy') +
+      '<span>26개 수집 완료<small>명예의 전당에 내 기록 올리기</small></span>' + icon('MoveRight') + '</button>'
+  }
+  function hall() {
+    t.refreshPassport()
+    if (t.done && !t.browsing && !t.revisiting) t.save()
+    dialog('명예의 전당', '<div class="hall"><p role="status">완주 기록을 불러오는 중…</p></div>', 'Trophy')
+    const body = $('.hall')
+    void import('./hall').then(({ mountHall }) => {
+      if (body.isConnected && modal.open) mountHall(body, t, passport)
+    }).catch(() => {
+      body.innerHTML = '<p role="alert">명예의 전당을 열지 못했어요.</p><button data-hall>다시 시도</button>'
+    })
+  }
   modal.addEventListener('click', (e) => {
+    if ((e.target as Element).closest('[data-hall]')) return hall()
     const box = modal.getBoundingClientRect()
     if (
       e.target === modal &&
@@ -532,7 +551,8 @@ export function attachUI(t: Trip, w: World, spot?: ScenicView) {
     for (const param of ['spot', 'tour', 'passport', 'ttukseom']) url.searchParams.delete(param)
     if (excursion) url.searchParams.set('passport', '4')
     else url.searchParams.set('ttukseom', '1')
-    if (!o.online) url.searchParams.set('offline', '')
+    // The building-layer choice is already saved. Keep an explicit offline
+    // URL, but don't disable checkpoint receipts when only buildings are off.
     location.replace(url)
   }
   function northInfo() {
@@ -580,7 +600,7 @@ export function attachUI(t: Trip, w: World, spot?: ScenicView) {
         '광나루와 뚝섬은 한 곳의 도장만 받아도 종주 요건을 충족합니다.</p>' +
         '<button id="viewNorth">' +
         icon('View') +
-        '뚝섬 3D로 보기</button>',
+        '뚝섬 3D로 보기</button>' + hallEntry(),
       'Stamp',
       '<div class="footer">' +
         (missed
@@ -645,7 +665,7 @@ export function attachUI(t: Trip, w: World, spot?: ScenicView) {
               '</p>'
             : '<div class="arrival-note"><p>부스터를 끄고 다시 지나면 도장을 받을 수 있어요.</p></div>'
         }
-      </div>`,
+      </div>` + hallEntry(),
       complete ? 'Flag' : 'Stamp',
       '<div class="footer">' +
         (received
@@ -698,7 +718,7 @@ export function attachUI(t: Trip, w: World, spot?: ScenicView) {
         : o.short
           ? '요약 여행 완주'
           : '국토종주 완주',
-      '<div class="award">' + result + '</div>',
+      '<div class="award">' + result + '</div>' + hallEntry(),
       'Flag',
       '<div class="footer"><button id="final" class="primary">' +
         (t.browsing ? '여행으로 복귀' : '스탬프 수첩') +
@@ -943,6 +963,7 @@ export function attachUI(t: Trip, w: World, spot?: ScenicView) {
       <div class="routeSummary bookSummary"><span id="mission">종주 인증 <b>${t.credited} / ${route.stamps.length}</b></span>
         <span>도장 수집 <b>${t.collected} / ${stamps.length}</b></span></div>
       <progress id="collection" aria-label="스탬프 수집" value="${t.collected}" max="${stamps.length}"></progress>
+      ${hallEntry()}
       ${missed.length ? `<button id="revisitNext">${icon('RotateCcw')}<span>놓친 도장 ${missed.length}개<small>${missed[0].name}</small></span><b>다시 받기${icon('MoveRight')}</b></button>` : ''}
       ${t.boost && !t.browsing && !t.done ? '<p class="bookNote">부스터가 켜져 있어요. 도장을 받으려면 인증센터를 지나기 전에 꺼 주세요.</p>' : ''}
       <p class="bookNote">뚝섬과 광나루는 한 곳의 도장만 받아도 종주 인증 1곳으로 인정해요. ${northHint}</p>
@@ -1262,6 +1283,7 @@ export function attachUI(t: Trip, w: World, spot?: ScenicView) {
   document.addEventListener('click', (e) => {
     if (menuOpen && e.target === $('#world') && !w.dragged) focus()
   })
+  press('#hall', hall)
   press('#book', () => passport())
   press('#course', itinerary)
   press('#map', itinerary)
@@ -1745,6 +1767,7 @@ export function attachUI(t: Trip, w: World, spot?: ScenicView) {
     $('#short').hidden = !!excursion || !o.short || t.browsing || t.revisiting
     $('#leave').hidden = !excursion && !t.browsing && !t.revisiting
     $('#count').textContent = String(t.collected)
+    $('#hall').classList.toggle('complete', t.collected === 26)
     $('#book .total').textContent = '/ ' + passportSize
     nextKey()
   }
@@ -1820,6 +1843,7 @@ export function attachUI(t: Trip, w: World, spot?: ScenicView) {
           const stamp = t.stops[t.count - 1]
           notify(stamp.name + ' 스탬프 획득', 'Stamp', t.count - 1)
           $('#count').textContent = String(t.collected)
+          $('#hall').classList.toggle('complete', t.collected === 26)
           if (!o.reduced)
             $('#book').animate(
               [{ transform: 'scale(1)' }, { transform: 'scale(1.09)' }, { transform: 'scale(1)' }],
@@ -1889,5 +1913,5 @@ export function attachUI(t: Trip, w: World, spot?: ScenicView) {
     if ($('#speed').textContent !== kph) $('#speed').textContent = kph
     return !modal.open
   }
-  return { update, modal, passport, lens }
+  return { update, modal, passport, hall, lens }
 }

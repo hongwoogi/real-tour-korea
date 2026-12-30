@@ -69,6 +69,14 @@ try {
     const mods = await sizes(p, mobile ? 'compact' : 'desktop')
     assert.equal(mods.includes('high-effects'), !mobile)
     assert.equal(mods.includes('hls.light'), false)
+    assert.equal(mods.includes('hall'), false)
+    if (mobile) await p.tap('#hall')
+    else await p.click('#hall')
+    await expect(p.locator('#modal')).toHaveAttribute('aria-label', '명예의 전당')
+    await expect(p.locator('#hallTotal')).toHaveText('0명')
+    await expect(p.locator('#hallRegister')).toHaveCount(0)
+    assert((await sizes(p, 'with hall')).includes('hall'))
+    await p.click('#close')
     const bikeAudio = () =>
       p.evaluate(
         () =>

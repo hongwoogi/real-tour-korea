@@ -3,6 +3,7 @@ import { useOnlineBuildings } from './addresses'
 import { compact } from './budget'
 import { type Route, type Stamp, clamp } from './route'
 import { type Weather, times } from './light'
+import { resetTrace, rideTrace } from './hall-trace'
 
 type Core = {
   init: (m: number, elapsed: number, travelled: number, bike: number, summary: number) => void
@@ -166,6 +167,8 @@ export class Trip {
   previousWaypoints: Record<string, string> = {}
   private backup = new Map<string, Save>()
   private lastSave = 0
+  private trace: ReturnType<typeof rideTrace> | null = null
+  private fresh = false
   canSave = true
   static async load(route: Route, options: Preferences) {
     const binary = await (await fetch('./journey.wasm', { cache: 'no-cache' })).arrayBuffer()
@@ -179,7 +182,7 @@ export class Trip {
   ) {
     this.resume()
   }
-  private get mainKey() {
+  get mainKey() {
     return (this.options.short ? 'summary' : 'full') + (this.options.reverse ? '.reverse' : '')
   }
   get storageName() {
@@ -371,6 +374,8 @@ export class Trip {
     }
     this.lastSave = data.elapsed
     this.auto = false
+    this.trace = null
+    this.fresh = !this.revisiting && !this.browsing && !data.elapsed && !data.travelled && !this.count
   }
   resume() {
     this.preview = -1
@@ -466,11 +471,13 @@ export class Trip {
   reset() {
     this.preview = -1
     this.revisitIndex = -1
+    resetTrace(this.storageName)
     if (!this.route.excursion) {
       this.northDate = undefined
       this.northProgress = 0
       this.northMissed = false
       this.otherCount = 0
+      resetTrace(this.mainKey + '.ttukseom')
       write(this.mainKey + '.ttukseom', {})
     }
     this.start({ ...defaults(), position: this.departure })
@@ -518,6 +525,10 @@ export class Trip {
     const skipped = this.core.tick(dt, grade) !== 0
     const reached = this.count > before
     const awarded = reached && !this.browsing && this.boost === 0
+    if (!this.browsing && (reached || moving || this.speed > 0)) {
+      if (this.trace === null) this.trace = rideTrace(this.storageName, this.fresh)
+      this.trace?.motion(this.options.bike, this.auto, this.boost > 0)
+    }
     if (reached) {
       if (this.done) this.auto = false
       if (!this.browsing) {
@@ -525,6 +536,7 @@ export class Trip {
         // aligned to their own stations, including across save and reload.
         this.stamps[before] = awarded ? new Date().toISOString() : null
         this.save()
+        this.trace?.gate(before, Math.round(this.elapsed * 1000), Math.round(this.travelled * 10), awarded, this.revisiting)
       }
     } else if (!this.browsing && (this.elapsed - this.lastSave > 2.5 || (moving && this.speed === 0)))
       this.save()

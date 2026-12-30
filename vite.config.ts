@@ -1,5 +1,6 @@
 import { defineConfig } from 'vite'
 import { stampDirectory } from './tools/stamp-directory'
+import { localHall } from './server/hall-local.js'
 
 export default defineConfig(({ mode }) => {
   // The comparison map only needs vector arithmetic from Three. Compile
@@ -7,8 +8,13 @@ export default defineConfig(({ mode }) => {
   const reference = mode === 'reference'
   return {
     base: './',
-    plugins: [{ name: 'stamp-directory', transformIndexHtml: stampDirectory }],
-    server: process.env.TOUR_TEST ? { watch: null, hmr: false } : undefined,
+    plugins: [
+      { name: 'stamp-directory', transformIndexHtml: stampDirectory },
+      { name: 'hall-local', configureServer: localHall, configurePreviewServer: localHall },
+    ],
+    server: process.env.TOUR_TEST
+      ? { watch: null, hmr: false }
+      : { watch: { ignored: ['**/.cache/**', '**/.venv/**', '**/engine/target/**'] } },
     build: {
       emptyOutDir: !reference,
       copyPublicDir: !reference,
